@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-05 익히면 좋을 표현 10개</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icons/icon-180.png?v=74c69be7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+  :root{--bg:#f7f8f3;--card:#fff;--ink:#1f2a1c;--sub:#6b7566;--lime:#7cb342;--lime-d:#558b2f;--hl:#eaf5d6;--line:#e3e7dc}
+  @media (prefers-color-scheme:dark){:root{--bg:#141712;--card:#1d211a;--ink:#e8eee2;--sub:#9aa591;--lime:#9ccc65;--lime-d:#c5e1a5;--hl:#2c3a1f;--line:#2e3428}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif;line-height:1.55}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 20px}
+  .wrap{max-width:820px;margin:0 auto}
+  h1{font-size:20px;margin:0 0 10px}
+  .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+  .bar label{color:var(--sub)}
+  select,button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer}
+  button.main{background:var(--lime);border-color:var(--lime);color:#fff;font-weight:600}
+  button.on{background:var(--hl);border-color:var(--lime)}
+  main{padding:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+  .card.playing{border-color:var(--lime);box-shadow:0 0 0 3px var(--hl)}
+  .top{display:flex;gap:10px;align-items:baseline}
+  .id{font-weight:700;color:var(--lime-d);min-width:34px}
+  .sit{font-weight:600}
+  .said{color:var(--sub);font-size:14px;margin:4px 0 12px 44px}
+  .row{display:flex;gap:10px;align-items:flex-start;margin:8px 0 0 44px}
+  .row .t{flex:1}
+  .en{font-size:19px;font-weight:600}
+  .ex .en{font-size:16px;font-weight:500}
+  .ko{color:var(--sub);font-size:14px}
+  .hideko .ko{filter:blur(5px);cursor:pointer}
+  .hideko .ko.show{filter:none}
+  mark{background:var(--hl);color:inherit;padding:0 3px;border-radius:4px;border-bottom:2px solid var(--lime)}
+  .play{flex:none;width:34px;height:34px;border-radius:50%;padding:0;font-size:14px}
+  .note{margin:12px 0 0 44px;font-size:14px;background:var(--hl);border-radius:8px;padding:8px 12px}
+  .speaking{background:var(--hl);border-radius:6px}
+  .nav{color:inherit;text-decoration:none;opacity:.6;margin-right:8px}
+  @media (max-width:560px){main{padding:12px}.card{padding:14px}.said,.row,.note{margin-left:0}.en{font-size:17px}.ex .en{font-size:15px}header{padding:10px 12px}}
+  footer{color:var(--sub);font-size:13px;text-align:center;padding:10px 20px 40px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1><a class="nav" href="./">←</a>🍋‍🟩 2026-12-05 익히면 좋을 표현 10개</h1>
+  <div class="bar">
+    <button class="main" id="all">▶ 전체 듣기</button>
+    <button id="stop">■ 멈춤</button>
+    <label>목소리</label><select id="voice"></select>
+    <label>속도</label>
+    <select id="rate"><option value="0.75">느리게</option><option value="0.9" selected>조금 느리게</option><option value="1">보통</option></select>
+    <label>반복</label>
+    <select id="rep"><option value="1" selected>1번</option><option value="2">2번</option><option value="3">3번</option></select>
+    <button id="hide">한국어 가리기</button>
+  </div>
+</div></header>
+<main class="wrap" id="list"></main>
+<footer>출처: 11-27 ~ 12-05 대화 · 문장을 누르거나 ▶ 를 누르면 읽어 줍니다</footer>
+
+<script>
+const DATA = [{"id": "E1", "situation": "놓치고 있는 일이 있는지 점검할 때", "said_ko": "지금 내가 놓치고 있는 작업들이 있어?", "source": "12-03", "en": "Is there anything that's falling through the cracks?", "examples": [{"en": "Let's double-check the list so nothing falls through the cracks.", "ko": "빠지는 것이 없도록 목록을 한 번 더 확인하자."}, {"en": "Since we split the work across three teams, I'm worried some tasks are falling through the cracks.", "ko": "업무를 세 팀에 나눠 맡긴 뒤로 일부가 빠질까 걱정이다."}], "note": "fall through the cracks — 여러 사람이나 여러 곳에 나뉘어 있어 빠뜨리기 쉬운 일을 뜻한다. '놓치고 있는 게 없나?'를 가볍게 물을 때 쓴다. 팀 회의와 1:1 모두에 쓸 수 있다.", "key": ["falling through the cracks", "nothing falls through the cracks"]}, {"id": "E2", "situation": "방법을 단계별로 설명해 달라고 할 때", "said_ko": "구체적인 방법을 설명해줘", "source": "12-01", "en": "Could you walk me through how to do it, step by step?", "examples": [{"en": "Can you walk me through the release steps before we start?", "ko": "시작하기 전에 배포 단계를 차근차근 설명해 줄래?"}, {"en": "Let me walk you through the changes I made.", "ko": "제가 한 변경 사항을 순서대로 설명드릴게요."}], "note": "walk through — 순서대로 차근차근 설명하다. 'explain'보다 과정을 따라가며 설명한다는 느낌이라 절차 · 작업 방법을 물을 때 잘 맞는다. 상대에게 부탁할 때 'Could you walk me through…?'로 시작하면 정중하다.", "key": ["walk me through", "step by step"]}, {"id": "E3", "situation": "동의하면서도 다른 의견을 정중하게 말할 때", "said_ko": "반만 맞는 점을 정중하게 짚어서 의견서를 쓰고 싶어", "source": "12-05", "en": "You have a point, but I'd like to suggest another way to look at it.", "examples": [{"en": "You have a point about the timeline, but I think we need more time for testing.", "ko": "일정에 대한 말씀은 일리가 있지만, 테스트 시간이 더 필요하다고 생각합니다."}, {"en": "I agree with part of your feedback, but I'd like to raise a few concerns about the rest.", "ko": "피드백 일부에는 동의하지만, 나머지에는 몇 가지 우려를 말씀드리고 싶습니다."}], "note": "'맞는 말이지만'을 상대 기분을 상하지 않게 말할 때 쓴다. 리뷰 의견서 · 회의 · 메일 모두 쓸 수 있다. 'but' 뒤에 내 제안이나 우려를 붙이는 것이 핵심이다.", "key": ["You have a point", "but I'd like to"]}, {"id": "E4", "situation": "지금 결론을 내지 않고 다음에 다시 이야기하자고 할 때", "said_ko": "이 건은 다음에 다시 이야기하자", "source": "11-27", "en": "Let's circle back on this next time.", "examples": [{"en": "We don't have the data yet, so let's circle back on this after the review.", "ko": "아직 데이터가 없으니 리뷰가 끝나면 이 건을 다시 논의하자."}, {"en": "I'd like to circle back to the budget question once we have the final numbers.", "ko": "최종 숫자가 나오면 예산 질문으로 다시 돌아가고 싶습니다."}], "note": "circle back — 나중에 다시 돌아와 이야기하다. 'pick this up'보다 회의 마무리 때 쓰기 편하고, 결정을 미룬다는 느낌이 약하다. 슬랙이나 메일 마무리에도 자주 쓴다.", "key": ["circle back", "next time"]}, {"id": "E5", "situation": "지금은 보관만 해 두고 나중에 쓰자고 할 때", "said_ko": "일단 이 내용 keep 남겨놔줘", "source": "12-05", "en": "Let's keep this on file for now.", "examples": [{"en": "The draft is good, but let's keep it on file in case we need it later.", "ko": "초안은 괜찮지만, 나중에 필요할 수 있으니 보관해 두자."}, {"en": "Please keep the old version on file until the new one is approved.", "ko": "새 버전이 승인될 때까지 이전 버전은 보관해 주세요."}], "note": "keep on file — 지우지 않고 보관해 두다. 지금 쓰지 않는 자료를 버리기 아까울 때 쓴다. 'Let's park this for now'도 같은 뜻이지만 격식이 조금 낮다.", "key": ["keep this on file", "for now"]}, {"id": "E6", "situation": "외부에 나가면 안 되는 자료라고 주의를 줄 때", "said_ko": "외부에 나가지 않도록 주의해 달라고 말함", "source": "11-27", "en": "Please make sure this stays strictly confidential.", "examples": [{"en": "This document is strictly confidential, so please don't forward it outside the team.", "ko": "이 문서는 대외비이니 팀 밖으로 전달하지 말아 주세요."}, {"en": "Please keep this strictly confidential until the announcement.", "ko": "발표 전까지는 이 내용을 철저히 비밀로 해 주세요."}], "note": "strictly confidential — 외부 공유가 금지된 대외비 자료에 쓴다. 'Please make sure'를 앞에 붙이면 부탁처럼 들려 부드럽다. 자료를 넘기면서 함께 말하면 좋다.", "key": ["strictly confidential", "make sure"]}, {"id": "E7", "situation": "같은 방식으로 나머지 파일도 처리해 달라고 할 때", "said_ko": "이 파일도 동일하게 처리해줘", "source": "12-02", "en": "Could you handle this file the same way?", "examples": [{"en": "Please handle the other two reports the same way.", "ko": "나머지 두 보고서도 같은 방식으로 처리해 주세요."}, {"en": "I already fixed the first slide. Can you handle the rest the same way?", "ko": "첫 장은 이미 고쳤어요. 나머지도 같은 방식으로 해 주실래요?"}], "note": "handle the same way — 앞에서 한 방식을 그대로 반복해 달라고 할 때 쓴다. 같은 작업을 여러 번 설명하지 않아도 되어 시간을 아낄 수 있다.", "key": ["handle this file the same way", "the same way"]}, {"id": "E8", "situation": "새 사람을 프로젝트에 합류시키겠다고 말할 때", "said_ko": "이 사람을 우리 프로젝트에 조인시킨다고 가정하고", "source": "12-02", "en": "We're thinking of bringing a new writer on board next month.", "examples": [{"en": "Once the budget is approved, we can bring a designer on board.", "ko": "예산이 승인되면 디자이너를 합류시킬 수 있습니다."}, {"en": "Before we bring someone on board, let's agree on the role and the scope.", "ko": "누군가를 합류시키기 전에 역할과 범위부터 정하자."}], "note": "bring someone on board — 사람을 팀이나 프로젝트에 합류시키다. 채용이 확정되지 않았을 때는 'thinking of'를 붙이면 조심스럽다. 'join'보다 팀 소속 느낌이 살아 있다.", "key": ["bring someone on board", "thinking of"]}, {"id": "E9", "situation": "비슷한 내용의 항목을 하나로 합치자고 할 때", "said_ko": "0과 1 합치기 / 2와 3 합치기", "source": "11-27", "en": "Let's consolidate these two sections into one.", "examples": [{"en": "We can consolidate the three status reports into a single weekly update.", "ko": "세 개의 상태 보고서를 주간 보고 하나로 합칠 수 있습니다."}, {"en": "Let's consolidate the duplicate tasks so the list is easier to follow.", "ko": "중복된 업무를 합쳐서 목록을 보기 쉽게 하자."}], "note": "consolidate — 여러 개를 하나로 모으다. 'merge'보다 격식 있고, 문서 · 보고 · 목록을 정리할 때 자연스럽다.", "key": ["consolidate", "into one"]}, {"id": "E10", "situation": "작업을 합친 뒤 무엇인가 어긋났다고 말할 때", "said_ko": "git에서 내려받으면서 뭔가 꼬인 것 같아", "source": "11-29", "en": "It looks like something got messed up when we merged the latest changes.", "examples": [{"en": "It looks like something got messed up during the upload, so let's check the files again.", "ko": "업로드 중에 뭔가 꼬인 것 같으니 파일을 다시 확인하자."}, {"en": "The numbers look off. I think something got messed up in the last update.", "ko": "숫자가 이상해요. 마지막 업데이트에서 뭔가 꼬인 것 같아요."}], "note": "get messed up — 무엇인가 잘못되어 꼬이다. 원인을 확정하지 못했을 때 'It looks like…'로 시작하면 단정하지 않고 말할 수 있다. 개발 · 문서 · 데이터 모두 쓸 수 있다.", "key": ["looks like", "got messed up"]}];
+
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function hl(text, keys){
+  let h = esc(text);
+  for (const k of keys){ const ek = esc(k); if (h.includes(ek)) { h = h.split(ek).join('<mark>'+ek+'</mark>'); break; } }
+  return h;
+}
+const list = document.getElementById('list');
+const lines = []; // {text, el, card}
+DATA.forEach((d, i) => {
+  const c = document.createElement('section'); c.className = 'card';
+  c.innerHTML = `<div class="top"><span class="id">${d.id}</span><span class="sit">${esc(d.situation)}</span></div>
+    ${d.said_ko ? `<div class="said">내가 쓴 말: “${esc(d.said_ko)}” ${d.source ? `<span style="opacity:.7">(${esc(d.source)})</span>` : ''}</div>` : '<div class="said"></div>'}`;
+  const add = (en, ko, cls) => {
+    const r = document.createElement('div'); r.className = 'row ' + cls;
+    r.innerHTML = `<button class="play" title="듣기">▶</button><div class="t"><div class="en">${hl(en, d.key)}</div>${ko ? `<div class="ko">${esc(ko)}</div>` : ''}</div>`;
+    const idx = lines.length; lines.push({text: en, el: r.querySelector('.en'), card: c});
+    r.querySelector('.play').onclick = () => playFrom(idx, true);
+    r.querySelector('.en').onclick = () => playFrom(idx, true);
+    const k = r.querySelector('.ko'); if (k) k.onclick = () => k.classList.toggle('show');
+    c.appendChild(r);
+  };
+  add(d.en, '', 'main');
+  d.examples.forEach(e => add(e.en, e.ko, 'ex'));
+  const n = document.createElement('div'); n.className = 'note'; n.textContent = '💡 ' + d.note; c.appendChild(n);
+  list.appendChild(c);
+});
+
+// ---- 목소리 ----
+// AUDIO = 문장 → 미리 만든 Google 목소리 녹음. 있으면 휴대폰에서도 같은 목소리로 듣는다.
+const AUDIO = {"Is there anything that's falling through the cracks?": "audio/3268f8564fd3.mp3", "Could you walk me through how to do it, step by step?": "audio/350a91dc9e67.mp3", "You have a point, but I'd like to suggest another way to look at it.": "audio/d683e26adfaa.mp3", "Let's circle back on this next time.": "audio/08a402ebb579.mp3", "Let's keep this on file for now.": "audio/31b98a3dcf6e.mp3", "Please make sure this stays strictly confidential.": "audio/f9b3d481b655.mp3", "Could you handle this file the same way?": "audio/f93cfd9fffa3.mp3", "We're thinking of bringing a new writer on board next month.": "audio/7351dc691f5c.mp3", "Let's consolidate these two sections into one.": "audio/85177dea5325.mp3", "It looks like something got messed up when we merged the latest changes.": "audio/323328198e6a.mp3", "Let's double-check the list so nothing falls through the cracks.": "audio/e534c02138b7.mp3", "Since we split the work across three teams, I'm worried some tasks are falling through the cracks.": "audio/f581a45f8416.mp3", "Can you walk me through the release steps before we start?": "audio/bcb803ec1eb0.mp3", "Let me walk you through the changes I made.": "audio/b6c5108a818a.mp3", "You have a point about the timeline, but I think we need more time for testing.": "audio/1d6d10a12e18.mp3", "I agree with part of your feedback, but I'd like to raise a few concerns about the rest.": "audio/93b4b745ba1c.mp3", "We don't have the data yet, so let's circle back on this after the review.": "audio/fe55da918010.mp3", "I'd like to circle back to the budget question once we have the final numbers.": "audio/cc21e1f1f142.mp3", "The draft is good, but let's keep it on file in case we need it later.": "audio/3d2d90a9994f.mp3", "Please keep the old version on file until the new one is approved.": "audio/80de0b740555.mp3", "This document is strictly confidential, so please don't forward it outside the team.": "audio/1d15da4f6b37.mp3", "Please keep this strictly confidential until the announcement.": "audio/7edb4cc28bd6.mp3", "Please handle the other two reports the same way.": "audio/273dcb0c1020.mp3", "I already fixed the first slide. Can you handle the rest the same way?": "audio/3d732daa5e78.mp3", "Once the budget is approved, we can bring a designer on board.": "audio/e08e87cb05bf.mp3", "Before we bring someone on board, let's agree on the role and the scope.": "audio/6d5d1dc40d58.mp3", "We can consolidate the three status reports into a single weekly update.": "audio/3181c5b308a9.mp3", "Let's consolidate the duplicate tasks so the list is easier to follow.": "audio/b3a5a2be1fa3.mp3", "It looks like something got messed up during the upload, so let's check the files again.": "audio/ef83235672a0.mp3", "The numbers look off. I think something got messed up in the last update.": "audio/a4cc52b450fe.mp3"};
+const HAS_REC = Object.keys(AUDIO).length > 0;
+const KEY = 'lime-eng-voice2';
+const vSel = document.getElementById('voice');
+const PREF = [/Ava.*(Premium|Enhanced)/i, /Samantha.*(Premium|Enhanced)/i, /Zoe.*(Premium|Enhanced)/i, /(Premium|Enhanced)/i, /Google US English/i, /Microsoft (Aria|Jenny).*Online/i, /^Ava/i, /^Samantha/i, /Allison|Susan|Nicky/i];
+let voices = [];
+function loadVoices(){
+  voices = (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(v => /^en[-_](US|GB|AU|CA|IE)/i.test(v.lang));
+  if (!voices.length && !HAS_REC) return;
+  const saved = localStorage.getItem(KEY);
+  let best = null;
+  if (saved !== 'rec') best = voices.find(v => v.name === saved);
+  if (!best && !HAS_REC){
+    for (const p of PREF){ best = voices.find(v => p.test(v.name) && /en[-_]US/i.test(v.lang)) || voices.find(v => p.test(v.name)); if (best) break; }
+    best = best || voices.find(v => /en[-_]US/i.test(v.lang)) || voices[0];
+  }
+  vSel.innerHTML = (HAS_REC ? `<option value="rec" ${best ? '' : 'selected'}>Google 목소리 (녹음)</option>` : '') +
+    voices.map((v, i) => `<option value="${i}" ${v === best ? 'selected' : ''}>${esc(v.name)} (${v.lang})</option>`).join('');
+}
+loadVoices(); if (window.speechSynthesis) speechSynthesis.onvoiceschanged = loadVoices;
+vSel.onchange = () => localStorage.setItem(KEY, vSel.value === 'rec' ? 'rec' : voices[vSel.value].name);
+
+// ---- 읽기 ----
+const player = new Audio(); player.preload = 'auto';
+let token = 0;
+function clearMarks(){ document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); document.querySelectorAll('.card.playing').forEach(e => e.classList.remove('playing')); }
+function stopAll(){ if (window.speechSynthesis) speechSynthesis.cancel(); player.pause(); player.onended = player.onerror = null; }
+function speak(text, rate){
+  return new Promise(res => {
+    if (!window.speechSynthesis) return res();
+    const u = new SpeechSynthesisUtterance(text);
+    const v = voices[vSel.value]; if (v){ u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
+    u.rate = rate; u.onend = u.onerror = res; speechSynthesis.speak(u);
+  });
+}
+function say(text){
+  const rate = parseFloat(document.getElementById('rate').value);
+  const src = AUDIO[text];
+  if (vSel.value !== 'rec' || !src) return speak(text, rate);
+  return new Promise(res => {
+    player.onended = () => res();
+    player.onerror = () => { player.onerror = null; speak(text, rate).then(res); };
+    player.src = src; player.playbackRate = rate; player.defaultPlaybackRate = rate;
+    const p = player.play(); if (p) p.catch(() => { player.onerror = null; speak(text, rate).then(res); });
+  });
+}
+async function playFrom(idx, single){
+  stopAll(); const my = ++token;
+  const reps = parseInt(document.getElementById('rep').value);
+  for (let i = idx; i < lines.length; i++){
+    if (my !== token) return;
+    clearMarks(); const L = lines[i]; L.el.classList.add('speaking'); L.card.classList.add('playing');
+    L.el.scrollIntoView({block:'center', behavior:'smooth'});
+    for (let r = 0; r < reps; r++){ if (my !== token) return; await say(L.text); await new Promise(s => setTimeout(s, 450)); }
+    if (single) break;
+    await new Promise(s => setTimeout(s, 500));
+  }
+  if (my === token) clearMarks();
+}
+document.getElementById('all').onclick = () => playFrom(0, false);
+document.getElementById('stop').onclick = () => { token++; stopAll(); clearMarks(); };
+document.getElementById('hide').onclick = e => { document.body.classList.toggle('hideko'); e.target.classList.toggle('on'); document.querySelectorAll('.ko.show').forEach(k => k.classList.remove('show')); };
+if('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js').catch(()=>{});
+</script>
+</body>
+</html>
