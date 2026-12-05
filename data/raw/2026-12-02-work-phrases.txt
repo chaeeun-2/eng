@@ -1,0 +1,132 @@
+[
+  {
+    "id": "E1",
+    "situation": "계획을 다시 살펴보고 실행하면 생길 위험을 미리 알려 달라고 할 때",
+    "said_ko": "이전에 세운 계획을 꼼꼼히 다시 보고, 그대로 실행하면 우려되는 문제점을 명확히 알려줘.",
+    "source": "11-21",
+    "en": "Could you take another careful look at the plan and flag any risks we might run into?",
+    "examples": [
+      {"en": "Before we start, please flag any risks we might run into.", "ko": "시작하기 전에 우리가 부딪힐 수 있는 위험을 미리 알려 주세요."},
+      {"en": "I checked the timeline again, and I'd like to flag one risk: the review may take longer than planned.", "ko": "일정을 다시 확인했는데, 한 가지 위험을 말씀드리면 검토가 예정보다 오래 걸릴 수 있습니다."}
+    ],
+    "note": "계획을 그대로 승인하기 전에 걸릴 수 있는 문제를 짚어 달라고 할 때 쓴다. flag 는 눈에 띄게 알려 준다는 뜻이다.",
+    "key": ["flag any risks", "take another careful look"]
+  },
+  {
+    "id": "E2",
+    "situation": "두 곳의 내용이 서로 맞지 않아 문제가 생겼을 때",
+    "said_ko": "두 기기의 할 일 목록이 계속 맞춰지지 않은 게 문제였어.",
+    "source": "11-30",
+    "en": "The real problem was that the two to-do lists were never in sync.",
+    "examples": [
+      {"en": "Can you make sure the task list is in sync across both files?", "ko": "두 파일의 작업 목록이 항상 같은 상태인지 확인해 줄래요?"},
+      {"en": "The data was out of sync after the update, so the report showed the wrong numbers.", "ko": "업데이트 후 데이터가 서로 어긋나서 보고서에 잘못된 숫자가 나왔습니다."}
+    ],
+    "note": "두 곳(파일 · 기기 · 팀 문서)의 내용이 어긋날 때 원인을 설명하는 말이다. in sync 는 맞는 상태, out of sync 는 어긋난 상태다.",
+    "key": ["in sync", "out of sync"]
+  },
+  {
+    "id": "E3",
+    "situation": "두 자료의 항목이 하나씩 똑같이 대응하지 않는다고 설명할 때",
+    "said_ko": "새 버전의 한 회차는 원래 회차와 1:1로 딱 맞지 않으니 신경 안 써도 돼.",
+    "source": "11-23",
+    "en": "One episode doesn't map one-to-one to the original, so don't worry about it.",
+    "examples": [
+      {"en": "The new report doesn't map one-to-one to last quarter's, because we changed the categories.", "ko": "카테고리를 바꿨기 때문에 새 보고서는 지난 분기 보고서와 항목이 하나씩 딱 맞지 않습니다."},
+      {"en": "Some of the old features don't map directly to the new tool.", "ko": "예전 기능 일부는 새 도구에 그대로 대응되지 않습니다."}
+    ],
+    "note": "두 자료가 항목 하나씩 똑같이 대응하지 않을 때 쓴다. map to 는 대응하다, one-to-one 은 하나씩 딱 맞는다는 뜻이다.",
+    "key": ["map one-to-one", "map directly"]
+  },
+  {
+    "id": "E4",
+    "situation": "회의 전에 팀의 설명과 기준을 맞춰 두자고 할 때",
+    "said_ko": "회의 전에 일정과 범위에 대해 우리 쪽 입장을 똑같이 맞춰 두자.",
+    "source": "11-23",
+    "en": "Before the meeting, let's get on the same page about the timeline and the scope.",
+    "examples": [
+      {"en": "Let's get on the same page before we talk to the client.", "ko": "고객과 이야기하기 전에 입장부터 맞춰 봅시다."},
+      {"en": "We're not on the same page yet about who owns this task.", "ko": "이 업무를 누가 맡는지에 대해 아직 우리 생각이 같지 않습니다."}
+    ],
+    "note": "팀원끼리 같은 설명과 같은 기준을 갖게 할 때 쓴다. 회의 전 사전 정리에 자주 쓴다.",
+    "key": ["get on the same page", "on the same page"]
+  },
+  {
+    "id": "E5",
+    "situation": "오류 알림이 떠서 고치기 전에 원인부터 찾아 달라고 할 때",
+    "said_ko": "지금 오류 알림이 떠 있어. 살펴보고 정확한 문제를 알려줘.",
+    "source": "11-27",
+    "en": "I'm getting an error message. Could you look into it and tell me exactly what's going wrong?",
+    "examples": [
+      {"en": "The sync keeps failing. Can you look into it and tell me what's causing it?", "ko": "동기화가 계속 실패합니다. 원인을 살펴보고 무엇 때문인지 알려 주실래요?"},
+      {"en": "Let me know once you've looked into it, so we can decide what to do next.", "ko": "살펴본 뒤 알려 주시면 다음에 무엇을 할지 정하겠습니다."}
+    ],
+    "note": "문제를 바로 고쳐 달라고 하기보다 원인을 먼저 찾아 달라고 할 때 쓴다. look into 는 조사하다, 살펴보다는 뜻이다.",
+    "key": ["look into", "exactly what's going wrong"]
+  },
+  {
+    "id": "E6",
+    "situation": "변경 내용을 짧게 알리는 배포 메시지를 부탁할 때",
+    "said_ko": "배포 메시지는 아주 간단하게 쓰고, 무엇이 바뀌었는지 강조해 줘.",
+    "source": "11-21",
+    "en": "Keep the release note short, and make sure to highlight what changed.",
+    "examples": [
+      {"en": "Please keep the update notice short and highlight the three biggest changes.", "ko": "업데이트 안내는 짧게 쓰고, 가장 큰 변화 세 가지를 강조해 주세요."},
+      {"en": "I'd like to highlight the new feature in the first paragraph.", "ko": "새 기능은 첫 문단에서 강조하고 싶습니다."}
+    ],
+    "note": "배포나 공유 문서에서 무엇을 바꿨는지를 먼저 보이게 할 때 쓴다. highlight 는 눈에 띄게 강조한다는 뜻이다.",
+    "key": ["highlight what changed", "highlight"]
+  },
+  {
+    "id": "E7",
+    "situation": "논의를 끊고 다음에 이어서 하자고 마무리할 때",
+    "said_ko": "일단 이건 다음에 이어서 하자.",
+    "source": "11-21",
+    "en": "Let's pick this up next time, once we have more data.",
+    "examples": [
+      {"en": "We're out of time, so let's pick this up in next week's meeting.", "ko": "시간이 다 됐으니 이건 다음 주 회의에서 이어서 하죠."},
+      {"en": "I'll pick up where we left off tomorrow.", "ko": "내일 멈춘 데부터 이어서 하겠습니다."}
+    ],
+    "note": "회의나 대화를 중간에 끊고 나중에 이어 갈 때 쓴다. pick up 은 다시 이어서 하다, pick this up 은 이 건을 이어서 하자는 뜻이다.",
+    "key": ["pick this up", "pick up where we left off"]
+  },
+  {
+    "id": "E8",
+    "situation": "영어 실력을 다시 다듬고 싶다고 말할 때",
+    "said_ko": "영어 공부가 필요해.",
+    "source": "11-21",
+    "en": "I need to brush up on my English, especially for meetings.",
+    "examples": [
+      {"en": "I want to brush up on my presentation skills before the review.", "ko": "리뷰 전에 발표 실력을 다시 다듬고 싶어요."},
+      {"en": "It's been a while, so I need to brush up on my grammar.", "ko": "오랜만이라 문법을 다시 점검해야 해요."}
+    ],
+    "note": "오랫동안 안 쓴 실력을 다시 갈고닦을 때 쓴다. brush up on 은 복습해서 다시 다지다는 뜻이다.",
+    "key": ["brush up on"]
+  },
+  {
+    "id": "E9",
+    "situation": "정기 미팅을 격주로 하기로 했다고 말할 때",
+    "said_ko": "상대가 격주로 만나자고 요청해 왔어.",
+    "source": "11-23",
+    "en": "We agreed to meet every other week starting next Monday.",
+    "examples": [
+      {"en": "Let's set up a recurring check-in every other week.", "ko": "2주에 한 번씩 정기 점검 시간을 잡읍시다."},
+      {"en": "They asked to meet every other week, so I'll send the invite.", "ko": "그쪽에서 2주마다 만나자고 해서 초대장을 보내겠습니다."}
+    ],
+    "note": "두 주 간격의 정기 미팅을 말할 때 쓴다. every other week 는 격주, 즉 두 주에 한 번이라는 뜻이다.",
+    "key": ["every other week"]
+  },
+  {
+    "id": "E10",
+    "situation": "일부러 뺀 내용을 다시 넣지 말아 달라고 할 때",
+    "said_ko": "그건 일부러 지운 거야. 다시 살리지 마.",
+    "source": "11-23",
+    "en": "I removed that section on purpose, so please don't bring it back.",
+    "examples": [
+      {"en": "I cut that part on purpose, since we decided it adds nothing to the story.", "ko": "그 부분은 일부러 뺐어요. 내용에 더해지는 게 없다고 판단했거든요."},
+      {"en": "Please don't restore it. I deleted it on purpose.", "ko": "복구하지 말아 주세요. 일부러 지운 거예요."}
+    ],
+    "note": "지운 것이 실수가 아니라고 알릴 때 쓴다. on purpose 는 일부러, bring it back 은 다시 가져오다는 뜻이다.",
+    "key": ["on purpose", "don't bring it back"]
+  }
+]

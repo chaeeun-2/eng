@@ -1,4 +1,4 @@
-# 단어장 (총 443개)
+# 단어장 (총 453개)
 
 `data/vocab.jsonl`에서 자동 생성. 직접 수정 금지.
 
@@ -1897,6 +1897,26 @@
 - break through(동사구, 띄어 씀) vs breakthrough(명사, 붙여 씀)
 - milestone — 예정된 이정표. breakthrough는 막힌 것을 뚫은 예상 밖의 진전
 - [[trench-n]]의 trench warfare(교착)와 대비되는 그림
+
+---
+
+### brush up on
+
+*구동사* · B1
+
+**복습해서 다시 다지다**
+
+> to review and improve a skill you used to have
+
+- I need to brush up on my English, especially for meetings.
+  - 특히 회의에서 쓰려면 영어를 다시 다듬어야 해요.
+  - 💡 오랫동안 안 쓴 실력을 다시 갈고닦을 때 쓴다. brush up on 은 복습해서 다시 다지다는 뜻이다.
+- I want to brush up on my presentation skills before the review.
+  - 리뷰 전에 발표 실력을 다시 다듬고 싶어요.
+- It's been a while, so I need to brush up on my grammar.
+  - 오랜만이라 문법을 다시 점검해야 해요.
+
+**연어**: brush up on my English
 
 ---
 
@@ -4113,6 +4133,26 @@
 
 ---
 
+### every other week
+
+*구문* · B1
+
+**격주로, 두 주에 한 번**
+
+> once every two weeks
+
+- We agreed to meet every other week starting next Monday.
+  - 다음 주 월요일부터 격주로 만나기로 했어요.
+  - 💡 두 주 간격의 정기 미팅을 말할 때 쓴다. every other week 는 격주, 즉 두 주에 한 번이라는 뜻이다.
+- Let's set up a recurring check-in every other week.
+  - 2주에 한 번씩 정기 점검 시간을 잡읍시다.
+- They asked to meet every other week, so I'll send the invite.
+  - 그쪽에서 2주마다 만나자고 해서 초대장을 보내겠습니다.
+
+**연어**: every other day, every other week
+
+---
+
 ### exaggerated
 
 *형용사* · B2 · /ɪɡˈzædʒəreɪtɪd/
@@ -4418,6 +4458,26 @@
 - That figures. = 그럴 줄 알았다(당연하다는 반응)
 - [[assume-v]]와 비교 — assume이 더 격식 있고 근거 없는 넘겨짚음을 가리킨다. figure는 가벼운 판단
 - 명사 figure는 숫자·인물·체형 등 뜻이 여럿이다
+
+---
+
+### flag any risks
+
+*구문* · B2 · business
+
+**위험을 미리 알려 주다**
+
+> to point out possible risks in advance
+
+- Could you take another careful look at the plan and flag any risks we might run into?
+  - 계획을 다시 꼼꼼히 살펴보고, 진행하면 부딪힐 위험이 있는지 말해 줄 수 있어요?
+  - 💡 계획을 그대로 승인하기 전에 걸릴 수 있는 문제를 짚어 달라고 할 때 쓴다. flag 는 눈에 띄게 알려 준다는 뜻이다.
+- Before we start, please flag any risks we might run into.
+  - 시작하기 전에 우리가 부딪힐 수 있는 위험을 미리 알려 주세요.
+- I checked the timeline again, and I'd like to flag one risk: the review may take longer than planned.
+  - 일정을 다시 확인했는데, 한 가지 위험을 말씀드리면 검토가 예정보다 오래 걸릴 수 있습니다.
+
+**연어**: flag risks, flag any risks
 
 ---
 
@@ -4880,6 +4940,26 @@
 - 사람에게 get involved with를 쓰면 '연애하다'로 읽히는 일이 많다(She got involved with a coworker)
 - participate — 격식체. get involved는 '발을 들이다'에 가까워 더 폭넓다
 - 부정문에서는 대체로 '휘말리기 싫다'는 회피의 뉘앙스다
+
+---
+
+### get on the same page
+
+*관용구* · B1 · business
+
+**같은 생각·같은 기준을 갖다, 입장을 맞추다**
+
+> to have the same understanding as others
+
+- Before the meeting, let's get on the same page about the timeline and the scope.
+  - 회의 전에 일정과 범위에 대해 입장을 맞춰 둡시다.
+  - 💡 팀원끼리 같은 설명과 같은 기준을 갖게 할 때 쓴다. 회의 전 사전 정리에 자주 쓴다.
+- Let's get on the same page before we talk to the client.
+  - 고객과 이야기하기 전에 입장부터 맞춰 봅시다.
+- We're not on the same page yet about who owns this task.
+  - 이 업무를 누가 맡는지에 대해 아직 우리 생각이 같지 않습니다.
+
+**연어**: get on the same page as, on the same page
 
 ---
 
@@ -5468,6 +5548,26 @@
 
 ---
 
+### highlight
+
+*동사* · B1 · business
+
+**강조하다, 눈에 띄게 하다**
+
+> to make something stand out and be noticed
+
+- Keep the release note short, and make sure to highlight what changed.
+  - 배포 메모는 짧게 쓰고, 무엇이 바뀌었는지는 꼭 강조해 주세요.
+  - 💡 배포나 공유 문서에서 무엇을 바꿨는지를 먼저 보이게 할 때 쓴다. highlight 는 눈에 띄게 강조한다는 뜻이다.
+- Please keep the update notice short and highlight the three biggest changes.
+  - 업데이트 안내는 짧게 쓰고, 가장 큰 변화 세 가지를 강조해 주세요.
+- I'd like to highlight the new feature in the first paragraph.
+  - 새 기능은 첫 문단에서 강조하고 싶습니다.
+
+**연어**: highlight what changed, highlight the key changes
+
+---
+
 ### hobble
 
 *동사* · C1 · /ˈhɒbl/
@@ -5801,6 +5901,26 @@
 **구분**:
 - despite — 같은 뜻이지만 of를 붙이지 않음 (despite of ✗)
 - although — 뒤에 절(주어+동사). in spite of 뒤에는 명사
+
+---
+
+### in sync
+
+*구문* · B2 · business
+
+**서로 맞는 상태, 어긋나지 않은 상태**
+
+> in agreement or matching with something else
+
+- The real problem was that the two to-do lists were never in sync.
+  - 진짜 문제는 두 개의 할 일 목록이 한 번도 맞춰지지 않았던 거예요.
+  - 💡 두 곳(파일 · 기기 · 팀 문서)의 내용이 어긋날 때 원인을 설명하는 말이다. in sync 는 맞는 상태, out of sync 는 어긋난 상태다.
+- Can you make sure the task list is in sync across both files?
+  - 두 파일의 작업 목록이 항상 같은 상태인지 확인해 줄래요?
+- The data was out of sync after the update, so the report showed the wrong numbers.
+  - 업데이트 후 데이터가 서로 어긋나서 보고서에 잘못된 숫자가 나왔습니다.
+
+**연어**: in sync with, out of sync
 
 ---
 
@@ -6735,6 +6855,26 @@
 
 ---
 
+### look into
+
+*구동사* · B1 · business
+
+**조사하다, 살펴보다**
+
+> to investigate or examine something
+
+- I'm getting an error message. Could you look into it and tell me exactly what's going wrong?
+  - 오류 메시지가 떠요. 살펴보고 정확히 무엇이 잘못됐는지 알려 줄래요?
+  - 💡 문제를 바로 고쳐 달라고 하기보다 원인을 먼저 찾아 달라고 할 때 쓴다. look into 는 조사하다, 살펴보다는 뜻이다.
+- The sync keeps failing. Can you look into it and tell me what's causing it?
+  - 동기화가 계속 실패합니다. 원인을 살펴보고 무엇 때문인지 알려 주실래요?
+- Let me know once you've looked into it, so we can decide what to do next.
+  - 살펴본 뒤 알려 주시면 다음에 무엇을 할지 정하겠습니다.
+
+**연어**: look into the cause, look into it
+
+---
+
 ### low-key
 
 *부사* · B2 · slang · /ˌloʊ ˈkiː/
@@ -6846,6 +6986,26 @@
 **구분**:
 - manoeuvre — 영국식 철자. 발음은 같음
 - tactic — 목적을 위한 수단 자체. maneuver는 판을 유리하게 바꾸는 '움직임'
+
+---
+
+### map one-to-one
+
+*구문* · B2 · business
+
+**하나씩 딱 맞게 대응하다**
+
+> to correspond exactly, one item to one item
+
+- One episode doesn't map one-to-one to the original, so don't worry about it.
+  - 한 회차가 원작과 1:1로 딱 맞지 않으니 신경 쓰지 마세요.
+  - 💡 두 자료가 항목 하나씩 똑같이 대응하지 않을 때 쓴다. map to 는 대응하다, one-to-one 은 하나씩 딱 맞는다는 뜻이다.
+- The new report doesn't map one-to-one to last quarter's, because we changed the categories.
+  - 카테고리를 바꿨기 때문에 새 보고서는 지난 분기 보고서와 항목이 하나씩 딱 맞지 않습니다.
+- Some of the old features don't map directly to the new tool.
+  - 예전 기능 일부는 새 도구에 그대로 대응되지 않습니다.
+
+**연어**: map to, map directly
 
 ---
 
@@ -7693,6 +7853,26 @@
 
 ---
 
+### on purpose
+
+*구문* · B1
+
+**일부러**
+
+> intentionally, not by accident
+
+- I removed that section on purpose, so please don't bring it back.
+  - 그 부분은 일부러 뺀 거니까 다시 넣지 말아 주세요.
+  - 💡 지운 것이 실수가 아니라고 알릴 때 쓴다. on purpose 는 일부러, bring it back 은 다시 가져오다는 뜻이다.
+- I cut that part on purpose, since we decided it adds nothing to the story.
+  - 그 부분은 일부러 뺐어요. 내용에 더해지는 게 없다고 판단했거든요.
+- Please don't restore it. I deleted it on purpose.
+  - 복구하지 말아 주세요. 일부러 지운 거예요.
+
+**연어**: do it on purpose, on purpose
+
+---
+
 ### on the edge of one's seat
 
 *관용구* · B2 · /ɒn ði edʒ əv wʌnz siːt/
@@ -8114,6 +8294,26 @@
 - petty crime(경범죄)·petty cash(소액 현금)처럼 '작은'이라는 중립 뜻도 있다
 - [[spite-n]](앙심)과 같이 자주 쓴다 — petty spite
 - [[nasty-adj]]는 대놓고 못됨, petty는 작은 일에 쪼잔함
+
+---
+
+### pick up
+
+*구동사* · B1
+
+**(멈췄던 일을) 다시 이어서 하다**
+
+> to resume something that was stopped
+
+- Let's pick this up next time, once we have more data.
+  - 데이터가 더 생기면 이건 다음에 이어서 하죠.
+  - 💡 회의나 대화를 중간에 끊고 나중에 이어 갈 때 쓴다. pick up 은 다시 이어서 하다, pick this up 은 이 건을 이어서 하자는 뜻이다.
+- We're out of time, so let's pick this up in next week's meeting.
+  - 시간이 다 됐으니 이건 다음 주 회의에서 이어서 하죠.
+- I'll pick up where we left off tomorrow.
+  - 내일 멈춘 데부터 이어서 하겠습니다.
+
+**연어**: pick this up, pick up where we left off
 
 ---
 
