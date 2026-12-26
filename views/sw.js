@@ -1,5 +1,5 @@
 /* 자동 생성 — scripts/build_pwa.py. 직접 고치지 말 것. */
-const V = 'eng-eda0420a1f';
+const V = 'eng-f171787c73';
 const SHELL = ["./", "./wordlist.html", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 const FONTS = /fonts\.(googleapis|gstatic)\.com/;
 
@@ -10,7 +10,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k))))
+      .then(ks => Promise.all(ks.filter(k => k.startsWith('eng-') && k !== V).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

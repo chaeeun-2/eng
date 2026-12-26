@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>단어장 — ENG</title>
+<meta name="theme-color" content="#E8EEF0">
+<script>
+/* 화면이 그려지기 전에 밝기를 정한다. 고른 적이 없으면 기기 설정을 따른다 */
+(function () {
+  var t; try { t = JSON.parse(localStorage.getItem('eng.theme')); } catch (e) {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="단어장">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-180.png?v=__ICON__">
+<link rel="icon" href="./icons/icon-192.png?v=__ICON__">
+<style>
+__CSS__</style>
+</head>
+<body>
+<header><div class="head"><div class="tabs"><span id="levels" role="group" aria-label="단계"></span><a href="./expr/">업무 표현</a></div><button class="icon" id="theme" data-act="theme"></button></div></header>
+<main id="main"></main>
+<nav aria-label="보기">
+  <button data-act="view" data-v="card" aria-label="카드 뷰" title="카드 뷰"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2.500"/><path d="M9 14h6"/></svg></button>
+  <button data-act="view" data-v="list" aria-label="리스트 뷰" title="리스트 뷰"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></svg></button>
+</nav>
+<div id="toast" role="status"></div>
+<script>const ENG = __DATA__;</script>
+<script>
+__JS__</script>
+</body>
+</html>

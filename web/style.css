@@ -1,0 +1,119 @@
+:root{
+  color-scheme:light;
+  --bg:#E8EEF0; --card:#FCFEFD; --ink:#17222E; --sub:#566572; --line:#CBD6DA;
+  --grid:#8FBBA2; --red:#CF3522; --ok:#35B870; --ok-text:#20935A; --press:#DCE5E8;
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#111A21; --card:#1A262F; --ink:#EAF0F2; --sub:#9DADB7; --line:#33434E;
+  --grid:#4F7B66; --red:#FF7862; --ok:#5FD08A; --ok-text:#5FD08A; --press:#263540;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  min-height:100dvh;display:flex;flex-direction:column;word-break:keep-all;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible{outline:3px solid var(--grid);outline-offset:2px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+
+header{position:sticky;top:0;z-index:2;background:var(--bg);padding:calc(4px + env(safe-area-inset-top)) 16px 0}
+.head{display:flex;align-items:center;gap:6px;max-width:600px;margin:auto}
+.head .icon{width:38px;height:38px;margin-right:-8px}
+.tabs{flex:1;display:flex;border-bottom:1px solid var(--line)}
+.tabs span{flex:2;display:flex} .tabs a{display:grid;place-items:center;text-decoration:none}
+.tabs button,.tabs a{flex:1;min-height:38px;font-size:15px;color:var(--sub);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs [aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+main{flex:1;width:100%;max-width:600px;margin:auto;padding:10px 16px calc(64px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+nav{position:fixed;inset:auto 0 0;z-index:2;display:flex;justify-content:center;background:var(--card);
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:0 1 300px;min-height:44px;color:var(--sub);display:flex;align-items:center;justify-content:center;gap:8px}
+nav [aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 3px var(--ink)}
+
+.stat{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--sub);min-height:28px}
+.stat b{color:var(--ink)} .stat .r{margin-left:auto}
+.stat button{position:relative;padding:4px 0;white-space:nowrap}
+.stat button::after{content:"";position:absolute;inset:-8px -8px -4px}
+.stat button i{font-style:normal;margin-left:6px;border-bottom:1px dashed var(--sub)}
+.gauge{height:3px;border-radius:2px;background:var(--line);overflow:hidden;margin:2px 0 8px}
+.gauge i{display:block;height:100%;background:var(--ok)}
+.bar{display:flex;align-items:center;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.bar .gap{flex:1}
+.seg{display:flex;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.seg button{min-height:30px;padding:0 11px;font-size:13px;color:var(--sub)}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.big{font-size:28px;line-height:1.3} .ask small{font-size:14px;font-weight:400;color:var(--sub)}
+.tag{font-size:12px;font-weight:700;color:var(--ok-text);border:1px solid var(--ok);border-radius:8px;padding:1px 6px;vertical-align:2px;white-space:nowrap}
+.target{font-weight:700;border-bottom:3px solid var(--grid);margin:0 3px}
+.readok{color:var(--ok-text);font-size:12px;white-space:nowrap}
+.go.again{max-width:240px;position:static}
+/* 보이는 높이는 32px, 누르는 자리는 위아래로 6px 더 넓다 */
+.pill{position:relative;min-height:32px;padding:0 12px;border:1px solid var(--line);border-radius:16px;background:var(--card);
+  display:inline-flex;align-items:center;gap:5px;font-size:13px;white-space:nowrap}
+.pill svg{width:16px;height:16px}
+.pill::after{content:"";position:absolute;inset:-6px 0}
+.pill[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.icon{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:var(--sub);flex:none}
+.icon:active,.pill:active,.opts button:active{background:var(--press)}
+.pill[aria-pressed=true]:active{background:var(--ink)}
+.icon.on{color:var(--red)} .icon.on svg{fill:currentColor}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px 18px}
+.top{display:flex;align-items:center;gap:4px}
+.top .ask{flex:1;font-size:18px;font-weight:700}
+.sent{font-size:22px;line-height:1.75;padding:8px 0 6px}
+/* 빈칸 — 너비는 늘 같다. 글자 수에 맞추면 답이 드러난다 */
+.hole{display:inline-block;width:92px;height:28px;vertical-align:-6px;margin:0 3px;border:1.5px solid var(--grid);border-radius:6px}
+/* 채점 — 맞히면 녹색, 틀리면 빨간 밑줄. 긴 숙어는 줄이 나뉘므로 동그라미 대신 밑줄 */
+.hit{font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hit.ok{color:var(--ok-text);border-bottom:3px solid var(--ok)}
+.hit.no{border-bottom:3px solid var(--red)}
+.row{display:flex;align-items:center;gap:6px}
+.row p{flex:1;color:var(--sub);font-size:15px}
+
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.opts button{min-height:68px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:17px;line-height:1.35}
+.opts small{display:block;font-size:12px;line-height:1.3;color:var(--sub)}
+.opts button:disabled{color:inherit;cursor:default;opacity:.55}
+.opts .right{opacity:1!important;border:2px solid var(--ok);font-weight:700}
+.opts .wrong{opacity:1!important;border:2px solid var(--red)}
+.opts .wrong span{text-decoration:line-through;text-decoration-color:var(--red)}
+
+.answer{border-top:1px solid var(--line);margin-top:12px;padding-top:12px;display:flex;gap:14px;align-items:center}
+.answer .w{font-size:20px;line-height:1.4;font-weight:700}
+.answer>div{flex:1;min-width:0}
+.meta{font-size:14px;color:var(--sub)}
+.go{position:sticky;bottom:calc(54px + env(safe-area-inset-bottom));flex:none;width:100%;min-height:54px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;font-size:17px}
+.go.quiet{position:static;background:transparent;color:var(--sub);border:1px solid var(--line);font-weight:400}
+.note{font-size:14px;font-weight:700;color:var(--red);margin-top:4px}
+.note.ok{color:var(--ok-text)}
+.empty{margin:auto;text-align:center;padding:40px 16px;display:grid;gap:14px;justify-items:center}
+.empty h2{font-size:20px} .empty p{color:var(--sub)}
+
+.search{width:100%;min-height:48px;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.chips{display:flex;gap:6px;overflow-x:auto;margin:4px -16px -2px;padding:6px 16px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.group{content-visibility:auto;contain-intrinsic-size:auto 1500px;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.group h2{display:flex;gap:14px;align-items:center;padding:14px;font-size:17px}
+.group h2 .meta{font-weight:400;display:block}
+.item{border-top:1px solid var(--line);padding:4px 4px 4px 14px}
+.item .line{display:flex;align-items:center}
+.item .open{flex:1;min-width:0;text-align:left;padding:4px 0}
+.item .w{display:block;font-size:18px;line-height:1.5;font-weight:600}
+.item .ko{display:block;font-size:14px;color:var(--sub)}
+.item .know{min-width:58px;min-height:36px;border:1px solid var(--line);border-radius:18px;font-size:13px;color:var(--sub);margin-right:8px}
+.item .know[aria-pressed=true]{border-color:var(--ok);color:var(--ok-text);font-weight:700}
+.item .exa{padding:0 10px 10px 0} .item .exa .sent{font-size:16px;line-height:1.5;padding:0;flex:1}
+.item .exa b{border-bottom:2px solid var(--red)}
+.tip{font-size:13px;color:var(--sub);margin-top:4px}
+.more{font-size:14px;color:var(--sub);margin-top:10px;display:grid;gap:4px}
+.more b{color:var(--ink);font-weight:600} .more ul{padding-left:18px}
+.item .exa .ko{padding-right:8px} .item .exa .row{margin-top:10px}
+.side{padding:4px 16px 14px;margin-bottom:12px}
+.pickv{appearance:none;-webkit-appearance:none;max-width:190px;font:inherit;font-size:13px;color:inherit}
+#toast{position:fixed;z-index:3;left:16px;right:16px;top:calc(8px + env(safe-area-inset-top));margin:auto;width:fit-content;max-width:calc(100% - 32px);
+  background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+/* 뜻 고르기 — 뜻이 길어서 한 줄에 하나씩 */
+.opts.one{grid-template-columns:1fr;gap:8px}
+.opts.one button{min-height:52px;font-size:16px;text-align:left;padding:8px 14px}

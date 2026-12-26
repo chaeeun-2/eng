@@ -36,6 +36,7 @@
 | `en` | string | ✅ | 추천 문장 |
 | `ko` | string | ✅ | 한국어 해석. **모든 예문에 반드시 포함** |
 | `note` | string | | 왜 이 문장인지 / 문법 포인트 |
+| `blank` | string | | 퀴즈에서 빈칸으로 만들 부분. 예문에 있는 글자 그대로. 활용형 · `one's` 는 `scripts/blanks.py` 가 스스로 찾으므로 **빌드가 못 찾았다고 알릴 때만** 적는다 |
 | `source` | string | | 출처 |
 
 ### 복습 상태 (`srs`)

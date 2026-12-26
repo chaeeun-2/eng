@@ -42,6 +42,8 @@ def main():
                 bad(f"예문 {i}: 영문(en)이 비어 있음")
             if not s.get("ko", "").strip():
                 bad(f"예문 {i}: 한국어 해석(ko)이 없음 — 모든 예문에 해석 필수")
+            if s.get("blank") and s["blank"] not in s.get("en", ""):
+                bad(f"예문 {i}: blank '{s['blank']}' 가 예문에 없음")
 
         for f in SRS_REQUIRED:
             if f not in (e.get("srs") or {}):

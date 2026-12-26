@@ -9,7 +9,6 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VOCAB = ROOT / "data" / "vocab.jsonl"
 VIEWS = ROOT / "views"
 ICONS = VIEWS / "icons"
 
@@ -18,13 +17,13 @@ SIZES = [180, 192, 512]
 MANIFEST = {
     "name": "ENG 단어장",
     "short_name": "단어장",
-    "description": "표제어·뜻·예문·해석을 한 표에서 보는 개인 영어 단어장",
+    "description": "예문 빈칸과 뜻 고르기로 외우는 개인 영어 단어장",
     "start_url": "./wordlist.html",
     "scope": "./",
     "display": "standalone",
     "orientation": "portrait",
-    "background_color": "#ECEEEC",
-    "theme_color": "#ECEEEC",
+    "background_color": "#E8EEF0",
+    "theme_color": "#E8EEF0",
     "lang": "ko",
     "icons": [
         {"src": "./icons/icon-192.png?v=__V__", "sizes": "192x192", "type": "image/png"},
@@ -48,7 +47,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k))))
+      .then(ks => Promise.all(ks.filter(k => k.startsWith('eng-') && k !== V).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -210,8 +209,8 @@ def main():
         json.dumps(MANIFEST, ensure_ascii=False, indent=2).replace("__V__", icon_v) + "\n",
         encoding="utf-8")
 
-    # 단어 데이터·아이콘이 바뀌면 버전이 바뀌고, 그래야 낡은 캐시가 버려진다
-    h = hashlib.sha256(VOCAB.read_bytes())
+    # 단어장 페이지(단어·화면)·아이콘이 바뀌면 버전이 바뀌고, 그래야 낡은 캐시가 버려진다
+    h = hashlib.sha256((VIEWS / "wordlist.html").read_bytes())
     for f in sorted(ICONS.glob("*.png")):   # 아이콘이 바뀌어도 새 캐시로
         h.update(f.read_bytes())
     digest = h.hexdigest()[:10]
