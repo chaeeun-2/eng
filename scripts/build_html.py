@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""data/vocab.jsonl + web/(page.html · style.css · app.js) -> views/wordlist.html 생성.
+"""data/vocab.jsonl + web/(page.html · style.css · app.js · stat.js) -> views/wordlist.html 생성.
 
 퀴즈 단어장 한 파일. 화면을 고칠 때는 web/ 을 고치고 다시 빌드한다.
 """
@@ -46,7 +46,7 @@ def main():
 
     doc = (WEB / "page.html").read_text(encoding="utf-8")
     for key, val in (("__ICON__", icon_v), ("__CSS__", (WEB / "style.css").read_text(encoding="utf-8")),
-                     ("__JS__", (WEB / "app.js").read_text(encoding="utf-8")), ("__DATA__", data)):
+                     ("__JS__", "".join((WEB / f).read_text(encoding="utf-8") for f in ("app.js", "stat.js"))), ("__DATA__", data)):
         doc = doc.replace(key, val)
     VIEWS.mkdir(exist_ok=True)
     (VIEWS / "wordlist.html").write_text(doc, encoding="utf-8")

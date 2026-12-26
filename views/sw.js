@@ -1,5 +1,5 @@
 /* 자동 생성 — scripts/build_pwa.py. 직접 고치지 말 것. */
-const V = 'eng-f171787c73';
+const V = 'eng-fb7d094824';
 const SHELL = ["./", "./wordlist.html", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 const FONTS = /fonts\.(googleapis|gstatic)\.com/;
 
