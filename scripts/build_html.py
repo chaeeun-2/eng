@@ -51,6 +51,11 @@ def main():
     VIEWS.mkdir(exist_ok=True)
     (VIEWS / "wordlist.html").write_text(doc, encoding="utf-8")
 
+    # 홈 화면 위젯(클로드 위젯 등)이 읽는 작은 파일 — 단어 · 뜻 · 예문 하나
+    rows = [{"word": e["word"], "meaning": e["meaning_ko"], "example": e["sentences"][0]["en"],
+             "example_ko": e["sentences"][0]["ko"]} for e in (entries[i] for i in order)]
+    (VIEWS / "widget.json").write_text(json.dumps(rows, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+
     none = [x["w"] for x in items if not any(s.get("b") for s in x["s"])]
     print(f"wrote views/wordlist.html ({len(items)} entries)")
     if none:

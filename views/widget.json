@@ -1,0 +1,2720 @@
+[
+{
+"word": "on purpose",
+"meaning": "일부러",
+"example": "I removed that section on purpose, so please don't bring it back.",
+"example_ko": "그 부분은 일부러 뺀 거니까 다시 넣지 말아 주세요."
+},
+{
+"word": "every other week",
+"meaning": "격주로, 두 주에 한 번",
+"example": "We agreed to meet every other week starting next Monday.",
+"example_ko": "다음 주 월요일부터 격주로 만나기로 했어요."
+},
+{
+"word": "brush up on",
+"meaning": "복습해서 다시 다지다",
+"example": "I need to brush up on my English, especially for meetings.",
+"example_ko": "특히 회의에서 쓰려면 영어를 다시 다듬어야 해요."
+},
+{
+"word": "pick up",
+"meaning": "(멈췄던 일을) 다시 이어서 하다",
+"example": "Let's pick this up next time, once we have more data.",
+"example_ko": "데이터가 더 생기면 이건 다음에 이어서 하죠."
+},
+{
+"word": "highlight",
+"meaning": "강조하다, 눈에 띄게 하다",
+"example": "Keep the release note short, and make sure to highlight what changed.",
+"example_ko": "배포 메모는 짧게 쓰고, 무엇이 바뀌었는지는 꼭 강조해 주세요."
+},
+{
+"word": "look into",
+"meaning": "조사하다, 살펴보다",
+"example": "I'm getting an error message. Could you look into it and tell me exactly what's going wrong?",
+"example_ko": "오류 메시지가 떠요. 살펴보고 정확히 무엇이 잘못됐는지 알려 줄래요?"
+},
+{
+"word": "get on the same page",
+"meaning": "같은 생각·같은 기준을 갖다, 입장을 맞추다",
+"example": "Before the meeting, let's get on the same page about the timeline and the scope.",
+"example_ko": "회의 전에 일정과 범위에 대해 입장을 맞춰 둡시다."
+},
+{
+"word": "map one-to-one",
+"meaning": "하나씩 딱 맞게 대응하다",
+"example": "One episode doesn't map one-to-one to the original, so don't worry about it.",
+"example_ko": "한 회차가 원작과 1:1로 딱 맞지 않으니 신경 쓰지 마세요."
+},
+{
+"word": "in sync",
+"meaning": "서로 맞는 상태, 어긋나지 않은 상태",
+"example": "The real problem was that the two to-do lists were never in sync.",
+"example_ko": "진짜 문제는 두 개의 할 일 목록이 한 번도 맞춰지지 않았던 거예요."
+},
+{
+"word": "flag any risks",
+"meaning": "위험을 미리 알려 주다",
+"example": "Could you take another careful look at the plan and flag any risks we might run into?",
+"example_ko": "계획을 다시 꼼꼼히 살펴보고, 진행하면 부딪힐 위험이 있는지 말해 줄 수 있어요?"
+},
+{
+"word": "do one's part",
+"meaning": "자기 몫을 하다, 맡은 바를 다하다",
+"example": "I just do my part.",
+"example_ko": "나는 내 할 일을 할 뿐이야."
+},
+{
+"word": "up to someone",
+"meaning": "~에게 달려 있다, ~가 정할 일이다",
+"example": "What people praise or blame me for isn't up to me.",
+"example_ko": "사람들의 칭찬이나 비난은 내 몫이 아니야."
+},
+{
+"word": "grace",
+"meaning": "품위, 우아함; (신의) 은총; 유예",
+"example": "She handled the loss with grace.",
+"example_ko": "그녀는 상실을 품위 있게 견뎠다."
+},
+{
+"word": "noble",
+"meaning": "고귀한, 숭고한; 귀족의",
+"example": "It was a noble thing to do.",
+"example_ko": "그건 고귀한 행동이었다."
+},
+{
+"word": "nobility",
+"meaning": "고귀함, 숭고함; 귀족 (계급)",
+"example": "There was a quiet nobility in the way he faced death.",
+"example_ko": "그가 죽음을 마주하는 모습에는 조용한 고귀함이 있었다."
+},
+{
+"word": "note to self",
+"meaning": "(스스로에게) 명심할 것, 나에게 하는 메모",
+"example": "Note to self: Don't reply to emails when angry.",
+"example_ko": "명심할 것: 화났을 때 메일 답장하지 말 것."
+},
+{
+"word": "take to heart",
+"meaning": "마음 깊이 새기다; (말을) 마음에 담아 두다",
+"example": "I took his advice to heart.",
+"example_ko": "그의 조언을 마음에 새겼다."
+},
+{
+"word": "keep in mind",
+"meaning": "명심하다, 염두에 두다",
+"example": "I need to keep this in mind.",
+"example_ko": "이걸 명심해야 해."
+},
+{
+"word": "at the expense of",
+"meaning": "~을 희생하여, ~을 대가로; ~의 비용으로",
+"example": "He's working hard at the expense of his health.",
+"example_ko": "그는 건강을 희생하면서 일하고 있다."
+},
+{
+"word": "sacrifice",
+"meaning": "희생하다",
+"example": "She's sacrificing her sleep to finish the project.",
+"example_ko": "그녀는 프로젝트를 끝내려고 잠을 희생하고 있다."
+},
+{
+"word": "disrupt",
+"meaning": "방해하다, 지장을 주다, 차질을 빚다",
+"example": "My schedule has been disrupted.",
+"example_ko": "일정에 차질이 생겼습니다."
+},
+{
+"word": "pile up",
+"meaning": "(일·문제가) 쌓이다, 밀리다",
+"example": "I missed one day, and now everything's piling up.",
+"example_ko": "하루 빠졌더니 할 일이 다 밀려 쌓였어."
+},
+{
+"word": "throw off",
+"meaning": "(일정·리듬을) 어긋나게 하다; 당황하게 하다",
+"example": "The meeting ran late and threw off my whole schedule.",
+"example_ko": "회의가 늦게 끝나서 일정이 다 꼬였어."
+},
+{
+"word": "win-win",
+"meaning": "모두에게 이로운 상황, 윈윈",
+"example": "It's a win-win for both of us.",
+"example_ko": "우리 둘 다 이득이야."
+},
+{
+"word": "kill two birds with one stone",
+"meaning": "일석이조, 한 번에 두 가지 목적을 이루다",
+"example": "Biking to work kills two birds with one stone. I save money and get exercise.",
+"example_ko": "자전거 출근은 일석이조야. 돈도 아끼고 운동도 돼."
+},
+{
+"word": "wicked",
+"meaning": "사악한, 못된; (속어) 끝내주는",
+"example": "She had wicked thoughts about her rival.",
+"example_ko": "그녀는 경쟁자에 대해 사악한 생각을 품었다."
+},
+{
+"word": "petty",
+"meaning": "쩨쩨한, 옹졸한; 사소한",
+"example": "I know it's petty, but I was glad he failed.",
+"example_ko": "쪼잔한 거 알지만 그가 실패해서 기뻤어."
+},
+{
+"word": "thus",
+"meaning": "따라서, 그러므로; 이렇게",
+"example": "The data is incomplete. Thus, we can't draw a conclusion.",
+"example_ko": "데이터가 불완전하다. 따라서 결론을 낼 수 없다."
+},
+{
+"word": "attainable",
+"meaning": "이룰 수 있는, 달성 가능한",
+"example": "Set goals that are realistic and attainable.",
+"example_ko": "현실적이고 이룰 수 있는 목표를 세워라."
+},
+{
+"word": "within reach",
+"meaning": "손 닿는 곳에; (현실적으로) 이룰 수 있는",
+"example": "Go for what's within reach.",
+"example_ko": "손이 닿는 것부터 노려."
+},
+{
+"word": "cope",
+"meaning": "(인터넷 속어) 정신승리, 자기 위안용 핑계",
+"example": "That's cope. You lost, just admit it.",
+"example_ko": "그거 정신승리야. 졌으면 그냥 인정해."
+},
+{
+"word": "sour grapes",
+"meaning": "신 포도 (못 가진 걸 별로라고 깎아내리는 정신승리)",
+"example": "He says he never wanted the job, but that's just sour grapes.",
+"example_ko": "그 일 원래 원하지도 않았다고 하는데, 그건 그냥 신 포도야."
+},
+{
+"word": "rationalize",
+"meaning": "(그럴듯하게) 합리화하다, 핑계를 대다",
+"example": "She rationalized the loss as a learning experience.",
+"example_ko": "그녀는 실패를 배움의 기회였다고 합리화했다."
+},
+{
+"word": "settle for",
+"meaning": "(아쉬운 대로) ~으로 만족하다, 눈을 낮춰 받아들이다",
+"example": "I settled for a smaller apartment.",
+"example_ko": "더 작은 아파트로 만족하기로 했다."
+},
+{
+"word": "meet halfway",
+"meaning": "(서로) 반씩 양보하다, 절충하다",
+"example": "Let's meet halfway.",
+"example_ko": "서로 반씩 양보하자."
+},
+{
+"word": "compromise",
+"meaning": "타협하다; (원칙·품질을) 굽히다, 손상시키다",
+"example": "We compromised on the price.",
+"example_ko": "우리는 가격에서 타협했다."
+},
+{
+"word": "subtly",
+"meaning": "은근히, 넌지시, 미묘하게",
+"example": "She subtly pressured me to stay.",
+"example_ko": "그녀는 남으라고 은근히 압박했다."
+},
+{
+"word": "low-key",
+"meaning": "은근히, 살짝 (속어); (형용사) 조용한, 요란하지 않은",
+"example": "I low-key love this song.",
+"example_ko": "나 이 노래 은근히 좋아."
+},
+{
+"word": "cave in",
+"meaning": "(지붕·천장이) 안으로 꺼지다; (압박에) 굴복하다",
+"example": "The roof caved in after the storm.",
+"example_ko": "폭풍이 지나간 뒤 지붕이 푹 꺼졌다."
+},
+{
+"word": "crumble",
+"meaning": "부스러지다, (서서히) 무너지다",
+"example": "The old wall began to crumble.",
+"example_ko": "낡은 벽이 부스러지기 시작했다."
+},
+{
+"word": "fall apart",
+"meaning": "산산이 무너지다, 엉망이 되다; (사람이) 무너지다",
+"example": "Everything fell apart after the accident.",
+"example_ko": "사고 뒤로 모든 게 무너졌다."
+},
+{
+"word": "come crashing down",
+"meaning": "와르르 무너지다; (계획·세상이) 한순간에 무너지다",
+"example": "The whole shelf came crashing down.",
+"example_ko": "선반이 통째로 와르르 무너졌다."
+},
+{
+"word": "aversion",
+"meaning": "혐오, 싫어함, 반감",
+"example": "She has a strong aversion to hospitals.",
+"example_ko": "그녀는 병원을 몹시 싫어한다."
+},
+{
+"word": "irritated",
+"meaning": "짜증 난, 신경이 거슬린; (피부가) 따끔거리는",
+"example": "She looked irritated when he interrupted her again.",
+"example_ko": "그가 또 말을 끊자 그녀는 짜증 난 표정이었다."
+},
+{
+"word": "unjustly",
+"meaning": "부당하게, 억울하게",
+"example": "He felt he had been unjustly accused.",
+"example_ko": "그는 자신이 억울하게 누명을 썼다고 느꼈다."
+},
+{
+"word": "retrieve",
+"meaning": "되찾아 오다, 회수하다; (정보를) 불러오다",
+"example": "She went back to the car to retrieve her phone.",
+"example_ko": "그녀는 휴대폰을 가지러 차로 돌아갔다."
+},
+{
+"word": "purse",
+"meaning": "(여성용) 핸드백 (미국); 지갑 (영국); 상금",
+"example": "She reached into her purse for her keys.",
+"example_ko": "그녀는 열쇠를 꺼내려고 핸드백에 손을 넣었다."
+},
+{
+"word": "merely",
+"meaning": "단지, 그저, 한낱",
+"example": "I was merely asking a question.",
+"example_ko": "나는 그냥 질문을 했을 뿐이야."
+},
+{
+"word": "jot down",
+"meaning": "(급히) 적어 두다, 메모하다",
+"example": "He was jotting down notes as the doctor spoke.",
+"example_ko": "그는 의사가 말하는 동안 메모를 적고 있었다."
+},
+{
+"word": "give a statement",
+"meaning": "진술하다, 성명을 내다",
+"example": "The witness gave a statement to the police.",
+"example_ko": "목격자는 경찰에 진술했다."
+},
+{
+"word": "rarity",
+"meaning": "드문 일, 희귀한 것; 희소성",
+"example": "Snow is a rarity in this part of the country.",
+"example_ko": "이 지역에서 눈은 보기 드문 일이다."
+},
+{
+"word": "altruism",
+"meaning": "이타심, 이타주의",
+"example": "She volunteered out of pure altruism.",
+"example_ko": "그녀는 순수한 이타심에서 자원봉사를 했다."
+},
+{
+"word": "reassuring",
+"meaning": "안심시키는, 마음을 놓이게 하는",
+"example": "She gave me a reassuring smile.",
+"example_ko": "그녀는 나를 안심시키는 미소를 지어 보였다."
+},
+{
+"word": "strand",
+"meaning": "(실·머리카락 등의) 가닥, 올; (이야기의) 갈래",
+"example": "She tucked a strand of hair behind her ear.",
+"example_ko": "그녀는 머리카락 한 가닥을 귀 뒤로 넘겼다."
+},
+{
+"word": "despair",
+"meaning": "절망, 체념",
+"example": "He fell into despair after the diagnosis.",
+"example_ko": "진단을 받은 뒤 그는 절망에 빠졌다."
+},
+{
+"word": "realtor",
+"meaning": "부동산 중개인 (미국식)",
+"example": "We called a realtor to help us sell the house.",
+"example_ko": "집을 팔려고 부동산 중개인에게 연락했다."
+},
+{
+"word": "real estate",
+"meaning": "부동산",
+"example": "She works in real estate.",
+"example_ko": "그녀는 부동산업에 종사한다."
+},
+{
+"word": "regard",
+"meaning": "(~로) 여기다, 간주하다; 바라보다",
+"example": "He is regarded as one of the best teachers in the school.",
+"example_ko": "그는 학교에서 가장 훌륭한 선생님 중 하나로 여겨진다."
+},
+{
+"word": "cryptic",
+"meaning": "수수께끼 같은, 아리송한, 숨은 뜻이 있는",
+"example": "He left a cryptic note on the table.",
+"example_ko": "그는 탁자 위에 알쏭달쏭한 쪽지를 남겼다."
+},
+{
+"word": "dissect",
+"meaning": "해부하다; (꼼꼼히) 뜯어 분석하다",
+"example": "In biology class, we dissected a frog.",
+"example_ko": "생물 시간에 개구리를 해부했다."
+},
+{
+"word": "chivalrous",
+"meaning": "(여성·약자에게) 정중하고 친절한, 기사도적인",
+"example": "It was chivalrous of him to give up his seat.",
+"example_ko": "그가 자리를 양보한 건 신사다운 행동이었다."
+},
+{
+"word": "faucet",
+"meaning": "수도꼭지 (미국식)",
+"example": "Turn off the faucet when you brush your teeth.",
+"example_ko": "양치할 때는 수도꼭지를 잠가."
+},
+{
+"word": "puke",
+"meaning": "토하다, 게우다 (구어)",
+"example": "I drank too much and puked all night.",
+"example_ko": "술을 너무 마셔서 밤새 토했다."
+},
+{
+"word": "onset",
+"meaning": "(특히 나쁜 일의) 시작, 발병",
+"example": "The onset of the disease was sudden.",
+"example_ko": "그 병은 갑자기 발병했다."
+},
+{
+"word": "nausea",
+"meaning": "메스꺼움, 구역질",
+"example": "The medicine can cause nausea and dizziness.",
+"example_ko": "그 약은 메스꺼움과 어지러움을 일으킬 수 있다."
+},
+{
+"word": "scurry",
+"meaning": "종종걸음으로 서둘러 가다, 허둥지둥 달려가다",
+"example": "The nurses scurried in and out of the room.",
+"example_ko": "간호사들이 종종걸음으로 방을 들락날락했다."
+},
+{
+"word": "impenetrable",
+"meaning": "뚫을 수 없는; 이해할 수 없는, 불가해한",
+"example": "The forest was dense and impenetrable.",
+"example_ko": "숲은 빽빽해서 들어갈 수가 없었다."
+},
+{
+"word": "assess",
+"meaning": "평가하다, (상황·가치를) 따져 판단하다",
+"example": "The doctors are still assessing the damage.",
+"example_ko": "의사들은 아직 손상 정도를 평가하고 있다."
+},
+{
+"word": "ensue",
+"meaning": "(결과로) 뒤따르다, 잇따라 일어나다",
+"example": "An argument ensued, and they stopped speaking.",
+"example_ko": "말다툼이 이어졌고, 그들은 서로 말을 끊었다."
+},
+{
+"word": "gruesome",
+"meaning": "섬뜩한, 소름 끼치는, 끔찍한 (죽음·부상 묘사)",
+"example": "The police found a gruesome scene inside the house.",
+"example_ko": "경찰은 집 안에서 끔찍한 광경을 발견했다."
+},
+{
+"word": "hearse",
+"meaning": "영구차, 운구차",
+"example": "The hearse moved slowly toward the cemetery.",
+"example_ko": "영구차가 묘지 쪽으로 천천히 움직였다."
+},
+{
+"word": "prematurely",
+"meaning": "너무 이르게, 때 이르게; 시기상조로",
+"example": "He died prematurely, at the age of forty.",
+"example_ko": "그는 마흔의 나이에 너무 일찍 세상을 떠났다."
+},
+{
+"word": "shrivel",
+"meaning": "쪼그라들다, 시들어 주름지다",
+"example": "His hands shriveled over the months.",
+"example_ko": "그의 손은 몇 달에 걸쳐 쪼그라들었다."
+},
+{
+"word": "latter",
+"meaning": "(둘 중) 후자의; (기간의) 후반의",
+"example": "Of the two options, I prefer the latter.",
+"example_ko": "두 선택지 중 나는 후자가 좋다."
+},
+{
+"word": "corpse",
+"meaning": "시체, 송장 (주로 사람의)",
+"example": "He said he did not want to be remembered as a corpse.",
+"example_ko": "그는 시체로 기억되고 싶지 않다고 말했다."
+},
+{
+"word": "on with",
+"meaning": "(하던 일을) 계속 이어가다, ~로 넘어가다",
+"example": "He cried for a while, and then on with the day.",
+"example_ko": "그는 잠시 울고는, 그러고 나서 하루를 이어갔다."
+},
+{
+"word": "frustrate",
+"meaning": "좌절시키다, 답답하게 하다; (계획을) 무산시키다",
+"example": "The delays frustrated everyone involved.",
+"example_ko": "지연 때문에 관련된 모두가 답답해했다."
+},
+{
+"word": "shortage",
+"meaning": "부족, 결핍, 품귀",
+"example": "The hospital faced a shortage of nurses.",
+"example_ko": "그 병원은 간호 인력 부족에 시달렸다."
+},
+{
+"word": "confrontation",
+"meaning": "대립, 충돌; 맞대면",
+"example": "He avoided confrontation all his life.",
+"example_ko": "그는 평생 대립을 피했다."
+},
+{
+"word": "nasty",
+"meaning": "고약한, 심술궂은; (상처·날씨가) 지독한, 역겨운",
+"example": "He made a nasty remark about her weight.",
+"example_ko": "그는 그의 체중에 대해 고약한 말을 했다."
+},
+{
+"word": "agitate",
+"meaning": "동요시키다, 불안하게 하다; (사회적으로) 선동하다; 휘젓다",
+"example": "The question visibly agitated him.",
+"example_ko": "그 질문은 눈에 띄게 그를 동요시켰다."
+},
+{
+"word": "mourn",
+"meaning": "애도하다, 상을 치르다; (잃은 것을) 아쉬워하다",
+"example": "The whole town mourned him.",
+"example_ko": "온 마을이 그를 애도했다."
+},
+{
+"word": "grieve",
+"meaning": "비통해하다, 슬퍼하다; 애도하다",
+"example": "He needed time to grieve.",
+"example_ko": "그에게는 슬퍼할 시간이 필요했다."
+},
+{
+"word": "anguish",
+"meaning": "극심한 정신적 고통, 번민, 비통",
+"example": "There was anguish in his voice.",
+"example_ko": "그의 목소리에는 비통함이 배어 있었다."
+},
+{
+"word": "occasionally",
+"meaning": "가끔, 이따금, 때때로",
+"example": "He occasionally forgot what day it was.",
+"example_ko": "그는 가끔 무슨 요일인지 잊곤 했다."
+},
+{
+"word": "fondness",
+"meaning": "좋아함, 애정; (~을) 즐기는 성향",
+"example": "He had a fondness for old jazz.",
+"example_ko": "그는 옛 재즈를 좋아했다."
+},
+{
+"word": "fatherly",
+"meaning": "아버지 같은, 자애로운",
+"example": "He gave me a fatherly pat on the shoulder.",
+"example_ko": "그는 아버지처럼 내 어깨를 두드렸다."
+},
+{
+"word": "I bet you",
+"meaning": "장담하는데, ~할걸, 분명 ~일 거야",
+"example": "I bet you he forgets again.",
+"example_ko": "장담하는데 걔 또 잊어버릴걸."
+},
+{
+"word": "contrary",
+"meaning": "반대의, 정반대의; (명사) 정반대",
+"example": "On the contrary, he looked relieved.",
+"example_ko": "그와는 반대로, 그는 안도한 표정이었다."
+},
+{
+"word": "ramble",
+"meaning": "횡설수설하다, 두서없이 길게 말하다; 정처 없이 거닐다",
+"example": "Sorry, I'm rambling.",
+"example_ko": "미안, 내가 말이 길어졌네."
+},
+{
+"word": "plead",
+"meaning": "간청하다, 애원하다; (법정에서) 답변하다, 주장하다",
+"example": "She pleaded with him to stay.",
+"example_ko": "그는 그에게 머물러 달라고 애원했다."
+},
+{
+"word": "mutter",
+"meaning": "(불만스럽게) 중얼거리다, 웅얼거리다",
+"example": "He muttered something under his breath.",
+"example_ko": "그는 뭔가를 낮게 중얼거렸다."
+},
+{
+"word": "distraction",
+"meaning": "주의를 흩뜨리는 것, 방해물; 기분 전환거리",
+"example": "The TV was a welcome distraction.",
+"example_ko": "TV는 반가운 기분 전환이었다."
+},
+{
+"word": "diminish",
+"meaning": "줄어들다, 약해지다; 줄이다, 깎아내리다",
+"example": "His strength diminished week by week.",
+"example_ko": "그의 기력은 주마다 약해졌다."
+},
+{
+"word": "lament",
+"meaning": "한탄하다, 애통해하다; (명사) 애가, 탄식",
+"example": "She lamented the years she had wasted.",
+"example_ko": "그는 허비한 세월을 한탄했다."
+},
+{
+"word": "devour",
+"meaning": "게걸스럽게 먹어치우다; (책·정보를) 탐독하다",
+"example": "He devoured the book in one night.",
+"example_ko": "그는 하룻밤에 그 책을 다 읽어치웠다."
+},
+{
+"word": "wee",
+"meaning": "아주 작은, 조그만 (스코틀랜드·아일랜드 말투)",
+"example": "I'm a wee bit tired.",
+"example_ko": "나 좀 피곤해."
+},
+{
+"word": "bother",
+"meaning": "① 귀찮게 하다, 신경 쓰이게 하다 ② (bother to do) 굳이 수고스럽게 ~하다 ③ (be bothered) 신경 쓰이다, 언짢다 ④ (명사) 성가신 일, 수고",
+"example": "Don't bother me right now.",
+"example_ko": "지금은 귀찮게 하지 마."
+},
+{
+"word": "attendance",
+"meaning": "출석, 참석; 참석자 수",
+"example": "Attendance in his class was never a problem.",
+"example_ko": "그의 수업에서 출석은 전혀 문제가 되지 않았다."
+},
+{
+"word": "flannel",
+"meaning": "플란넬 (부드럽게 기모를 세운 모직·면직물)",
+"example": "He was wrapped in a flannel robe.",
+"example_ko": "그는 플란넬 가운을 둘러 입고 있었다."
+},
+{
+"word": "plaid",
+"meaning": "격자무늬(의), 타탄체크",
+"example": "He wore the same plaid shirt every Tuesday.",
+"example_ko": "그는 화요일마다 같은 격자무늬 셔츠를 입었다."
+},
+{
+"word": "fumble",
+"meaning": "더듬거리다, 서투르게 만지작거리다; (말을) 더듬다",
+"example": "He fumbled with the buttons on his shirt.",
+"example_ko": "그는 셔츠 단추를 서투르게 만지작거렸다."
+},
+{
+"word": "gaunt",
+"meaning": "수척한, 바짝 여윈 (병·굶주림으로)",
+"example": "His face had grown gaunt in a few months.",
+"example_ko": "그의 얼굴은 몇 달 사이에 수척해졌다."
+},
+{
+"word": "flank",
+"meaning": "양옆에 있다, 측면을 두르다",
+"example": "Two tall trees flanked the front door.",
+"example_ko": "키 큰 나무 두 그루가 현관 양옆에 서 있었다."
+},
+{
+"word": "suburban",
+"meaning": "교외의, 근교의; (경멸) 평범하고 재미없는",
+"example": "They lived in a suburban house with a wide lawn.",
+"example_ko": "그들은 넓은 잔디가 있는 교외 주택에 살았다."
+},
+{
+"word": "suburb",
+"meaning": "교외, 근교 (도시 바깥의 주거 지역)",
+"example": "He grew up in a quiet suburb of Detroit.",
+"example_ko": "그는 디트로이트 근교의 조용한 동네에서 자랐다."
+},
+{
+"word": "deferment",
+"meaning": "(징집·납부의) 연기, 유예",
+"example": "A student deferment kept him out of the war.",
+"example_ko": "학생 징집 유예 덕에 그는 전쟁에 나가지 않았다."
+},
+{
+"word": "enroll",
+"meaning": "등록하다, 수강 신청하다, 입학하다",
+"example": "He enrolled in her sociology class on a whim.",
+"example_ko": "그는 즉흥적으로 그의 사회학 수업을 신청했다."
+},
+{
+"word": "slob",
+"meaning": "게으름뱅이, 지저분하고 단정하지 못한 사람",
+"example": "He called himself a slob in his younger days.",
+"example_ko": "그는 젊을 때 자기가 게으름뱅이였다고 말했다."
+},
+{
+"word": "squirm",
+"meaning": "몸을 꿈틀거리다, (어색해) 안절부절못하다",
+"example": "The students squirmed when he asked about death.",
+"example_ko": "그가 죽음에 대해 묻자 학생들은 안절부절못했다."
+},
+{
+"word": "suffocate",
+"meaning": "질식시키다, 숨이 막히다; (비유) 숨 막히게 하다",
+"example": "He feared he would suffocate in his own body.",
+"example_ko": "그는 제 몸 안에서 숨이 막혀 죽을까 두려워했다."
+},
+{
+"word": "haunt",
+"meaning": "(기억·생각이) 계속 따라다니며 괴롭히다; (유령이) 출몰하다",
+"example": "The question haunted him for years.",
+"example_ko": "그 질문은 몇 년이고 그를 따라다녔다."
+},
+{
+"word": "glimpse",
+"meaning": "흘끗 보임, 언뜻 봄; (일부만 드러난) 엿보기",
+"example": "I caught a glimpse of him through the window.",
+"example_ko": "나는 창문 너머로 그를 언뜻 봤다."
+},
+{
+"word": "glance",
+"meaning": "흘끗 보다, 잠깐 눈길을 주다; (명사) 흘끗 봄",
+"example": "He glanced at the clock and kept talking.",
+"example_ko": "그는 시계를 흘끗 보고는 말을 이어갔다."
+},
+{
+"word": "pursue",
+"meaning": "추구하다, 밀고 나가다; 뒤쫓다",
+"example": "He pursued teaching for thirty-five years.",
+"example_ko": "그는 35년간 가르치는 일에 매진했다."
+},
+{
+"word": "presence",
+"meaning": "존재, 있음; 참석; 풍기는 기운, 존재감",
+"example": "His presence filled the room.",
+"example_ko": "그의 존재감이 방을 가득 채웠다."
+},
+{
+"word": "pathetic",
+"meaning": "한심한, 형편없는; 가엾은, 애처로운",
+"example": "He thought his own fear was pathetic.",
+"example_ko": "그는 자신의 두려움이 한심하다고 생각했다."
+},
+{
+"word": "astonish",
+"meaning": "깜짝 놀라게 하다, 경탄하게 하다",
+"example": "His calm astonished everyone in the room.",
+"example_ko": "그의 침착함은 방 안 모두를 놀라게 했다."
+},
+{
+"word": "contagious",
+"meaning": "전염성의, 옮기 쉬운; (감정이) 전파되는",
+"example": "His laugh was contagious.",
+"example_ko": "그의 웃음은 전염성이 있었다."
+},
+{
+"word": "amphetamine",
+"meaning": "암페타민 (중추신경 흥분제)",
+"example": "He was prescribed amphetamines for narcolepsy.",
+"example_ko": "그는 기면증 때문에 암페타민을 처방받았다."
+},
+{
+"word": "gift-bearing",
+"meaning": "선물을 들고 오는, 선물을 가져오는",
+"example": "Gift-bearing students filled the small room.",
+"example_ko": "선물을 든 학생들이 작은 방을 가득 채웠다."
+},
+{
+"word": "easy marker",
+"meaning": "점수를 후하게 주는 사람 (교수·채점자)",
+"example": "Word got around that he was an easy marker.",
+"example_ko": "그가 점수를 후하게 준다는 소문이 돌았다."
+},
+{
+"word": "each one of",
+"meaning": "~의 하나하나 모두, 그중 각각",
+"example": "Each one of us carries that fear.",
+"example_ko": "우리 하나하나가 모두 그 두려움을 안고 있다."
+},
+{
+"word": "at all",
+"meaning": "(부정문에서) 전혀, 조금도; (의문·조건문에서) 조금이라도",
+"example": "It took no notice at all.",
+"example_ko": "그것은 전혀 아랑곳하지 않았다."
+},
+{
+"word": "nor",
+"meaning": "~도 또한 아니다 (neither A nor B)",
+"example": "He was neither angry nor sad.",
+"example_ko": "그는 화나지도 슬프지도 않았다."
+},
+{
+"word": "intend on",
+"meaning": "※ 비표준 — ~할 작정이다 (말할 때만 쓰이는 형태. 글에는 intend to / plan on을 쓸 것)",
+"example": "I intend on staying until Friday.",
+"example_ko": "금요일까지 있을 작정이다."
+},
+{
+"word": "intent on",
+"meaning": "~에 몰두한; ~하기로 작정한",
+"example": "He was intent on finishing the book before he died.",
+"example_ko": "그는 죽기 전에 그 책을 끝내기로 작정하고 있었다."
+},
+{
+"word": "tension of opposites",
+"meaning": "대립하는 것들 사이의 팽팽한 긴장, 상반된 두 힘의 줄다리기",
+"example": "Life is a series of pulls back and forth-a tension of opposites.",
+"example_ko": "삶은 앞뒤로 당기는 힘들의 연속이다. 상반된 것들의 긴장이다."
+},
+{
+"word": "dread",
+"meaning": "몹시 두려워하다, 지레 겁내다; (명사) 두려움",
+"example": "He dreaded the nights most of all.",
+"example_ko": "그는 무엇보다 밤이 두려웠다."
+},
+{
+"word": "decay",
+"meaning": "쇠퇴, 부패, 썩음; 쇠퇴하다, 썩다",
+"example": "He watched the slow decay of his own muscles.",
+"example_ko": "그는 자기 근육이 서서히 쇠퇴하는 것을 지켜봤다."
+},
+{
+"word": "insidious",
+"meaning": "서서히 퍼져 해로운, 모르는 사이 번지는; 음흉한",
+"example": "ALS is an insidious disease.",
+"example_ko": "루게릭병은 모르는 사이 진행되는 병이다."
+},
+{
+"word": "induce",
+"meaning": "유발하다, 초래하다; 설득해 ~하게 하다",
+"example": "The drug induced a deep sleep.",
+"example_ko": "그 약이 깊은 잠을 유도했다."
+},
+{
+"word": "humility",
+"meaning": "겸손, 겸허함",
+"example": "He spoke with genuine humility.",
+"example_ko": "그는 진심 어린 겸손으로 말했다."
+},
+{
+"word": "composure",
+"meaning": "침착함, 평정, 마음의 평온",
+"example": "She regained her composure and went on.",
+"example_ko": "그는 평정을 되찾고 말을 이어갔다."
+},
+{
+"word": "go easy on",
+"meaning": "살살 다루다, 봐주다; (양을) 적당히 하다",
+"example": "Go easy on him, he's had a rough week.",
+"example_ko": "그를 좀 봐줘. 힘든 한 주였어."
+},
+{
+"word": "usher",
+"meaning": "안내하다, 인도해 들이다; (새 시대를) 열다",
+"example": "We were ushered into a small room.",
+"example_ko": "우리는 작은 방으로 안내받아 들어갔다."
+},
+{
+"word": "get involved",
+"meaning": "참여하다, 관여하다; (일·관계에) 엮이다",
+"example": "Don't assume that it's too late to get involved.",
+"example_ko": "참여하기에 너무 늦었다고 단정하지 마라."
+},
+{
+"word": "attic",
+"meaning": "다락방, 지붕 밑 방",
+"example": "The boxes had sat in the attic for years.",
+"example_ko": "그 상자들은 몇 년째 다락에 놓여 있었다."
+},
+{
+"word": "figure",
+"meaning": "~라고 생각하다, 짐작하다 (구어); 계산하다",
+"example": "...which I figured was my natural fate.",
+"example_ko": "나는 그게 내 당연한 운명이라고 생각했다."
+},
+{
+"word": "bury",
+"meaning": "묻다, 매장하다; (감정을) 숨기다, 파묻히다",
+"example": "He was buried beside his mother.",
+"example_ko": "그는 어머니 곁에 묻혔다."
+},
+{
+"word": "courtship",
+"meaning": "구애 (기간), 연애 시절; (동물의) 구애 행동",
+"example": "They married after a short courtship.",
+"example_ko": "그들은 짧은 연애 끝에 결혼했다."
+},
+{
+"word": "absence",
+"meaning": "부재, 없음; 결석, 결근",
+"example": "In the absence of evidence, we can't act.",
+"example_ko": "증거가 없는 상태에서는 움직일 수 없다."
+},
+{
+"word": "despite",
+"meaning": "~에도 불구하고",
+"example": "Despite the pain, he kept teaching.",
+"example_ko": "고통에도 불구하고 그는 계속 가르쳤다."
+},
+{
+"word": "somehow",
+"meaning": "어찌 된 영문인지, 왠지; 어떻게든",
+"example": "...a teacher who somehow loved me.",
+"example_ko": "어찌 된 영문인지 나를 사랑해준 선생님."
+},
+{
+"word": "demand",
+"meaning": "요구; (상품에 대한) 수요",
+"example": "Skilled nurses are in high demand.",
+"example_ko": "숙련된 간호사는 수요가 많다."
+},
+{
+"word": "insatiable",
+"meaning": "만족할 줄 모르는, 채워지지 않는",
+"example": "He had an insatiable appetite for news.",
+"example_ko": "그는 뉴스에 대한 끝없는 욕구가 있었다."
+},
+{
+"word": "avert",
+"meaning": "(눈을) 돌리다; (위기를) 막다, 모면하다",
+"example": "She averted her eyes from the bed.",
+"example_ko": "그는 침대에서 눈을 돌렸다."
+},
+{
+"word": "contorted",
+"meaning": "(고통·분노로) 일그러진, 뒤틀린",
+"example": "His face was contorted with pain.",
+"example_ko": "그의 얼굴은 고통으로 일그러져 있었다."
+},
+{
+"word": "sour",
+"meaning": "(관계·분위기가) 틀어지다, 상하다; 시어지다",
+"example": "Their friendship soured after the money.",
+"example_ko": "돈 문제 이후 그들의 우정은 틀어졌다."
+},
+{
+"word": "strut",
+"meaning": "으스대며 걷다, 뽐내며 활보하다",
+"example": "He strutted across the floor like a young man.",
+"example_ko": "그는 젊은이처럼 으스대며 바닥을 가로질렀다."
+},
+{
+"word": "unfold",
+"meaning": "(사건이) 전개되다, 펼쳐지다; (접힌 것을) 펴다",
+"example": "He sensed the story about to unfold.",
+"example_ko": "그는 곧 펼쳐질 이야기를 예감했다."
+},
+{
+"word": "rousing",
+"meaning": "사기를 북돋우는, 열렬한, 가슴을 뛰게 하는",
+"example": "He gave a rousing speech to the graduates.",
+"example_ko": "그는 졸업생들에게 가슴을 뛰게 하는 연설을 했다."
+},
+{
+"word": "synonymous",
+"meaning": "동의어의; ~와 마찬가지인, ~ 하면 곧 떠오르는",
+"example": "His name became synonymous with courage.",
+"example_ko": "그의 이름은 용기와 동의어가 되었다."
+},
+{
+"word": "a stream of",
+"meaning": "끊이지 않고 이어지는 ~의 행렬·흐름",
+"example": "There was a growing stream of visitors to his house.",
+"example_ko": "그의 집을 찾는 방문객이 점점 늘어났다."
+},
+{
+"word": "to one's surprise",
+"meaning": "~가 놀랍게도",
+"example": "To their own surprise, they were laughing.",
+"example_ko": "그들 스스로도 놀랍게도, 그들은 웃고 있었다."
+},
+{
+"word": "urinate",
+"meaning": "소변을 보다",
+"example": "He could no longer urinate without help.",
+"example_ko": "그는 도움 없이는 더 이상 소변을 볼 수 없었다."
+},
+{
+"word": "shrink",
+"meaning": "줄어들다, 쪼그라들다; 움츠러들다",
+"example": "He had shrunk down to almost nothing.",
+"example_ko": "그는 거의 아무것도 아닌 크기로 쪼그라들어 있었다."
+},
+{
+"word": "be of value",
+"meaning": "가치가 있다, 쓸모가 있다",
+"example": "Since everyone was going to die, he could be of great value, right?",
+"example_ko": "누구나 죽을 테니, 그는 큰 쓸모가 있을 수 있었다, 그렇지?"
+},
+{
+"word": "wither",
+"meaning": "시들다, 말라 오그라들다; (힘이) 쇠하다",
+"example": "His legs withered up month by month.",
+"example_ko": "그의 다리는 달이 갈수록 시들어갔다."
+},
+{
+"word": "sword",
+"meaning": "검, 칼",
+"example": "He drew his sword and stepped forward.",
+"example_ko": "그는 검을 뽑아 들고 앞으로 나섰다."
+},
+{
+"word": "profound",
+"meaning": "심오한, 깊은; (영향이) 크고 깊은",
+"example": "It had a profound effect on me.",
+"example_ko": "그것은 내게 깊은 영향을 주었다."
+},
+{
+"word": "flesh",
+"meaning": "살, 살점; 육체, 몸",
+"example": "The flesh had melted from his arms.",
+"example_ko": "그의 팔에서 살이 빠져 있었다."
+},
+{
+"word": "by the end",
+"meaning": "끝날 무렵에는, 끝에 가서는",
+"example": "By the end, he could no longer hold a pen.",
+"example_ko": "끝 무렵 그는 더 이상 펜을 쥐지 못했다."
+},
+{
+"word": "way up",
+"meaning": "저 위쪽에, 훨씬 위로",
+"example": "The cabin was way up in the hills.",
+"example_ko": "그 오두막은 산속 저 위에 있었다."
+},
+{
+"word": "divine intervention",
+"meaning": "신의 개입, 하늘이 도운 일, 기적",
+"example": "It would take divine intervention to fix this.",
+"example_ko": "이걸 고치려면 기적이라도 일어나야 한다."
+},
+{
+"word": "yearn for",
+"meaning": "간절히 그리워하다, 애타게 동경하다",
+"example": "She yearned for the life she had left behind.",
+"example_ko": "그는 두고 온 삶을 간절히 그리워했다."
+},
+{
+"word": "on the edge of one's seat",
+"meaning": "손에 땀을 쥐고, 몰입해서 조마조마한",
+"example": "The ending had us on the edge of our seats.",
+"example_ko": "결말은 우리를 손에 땀 쥐게 했다."
+},
+{
+"word": "demise",
+"meaning": "죽음 (격식·완곡); (제도·회사의) 종말, 몰락",
+"example": "The company was sold shortly after his demise.",
+"example_ko": "그가 세상을 떠난 직후 회사는 매각되었다."
+},
+{
+"word": "crave",
+"meaning": "갈망하다, 몹시 당기다, 간절히 원하다",
+"example": "I'm craving something sweet.",
+"example_ko": "단 게 몹시 당긴다."
+},
+{
+"word": "get rid of",
+"meaning": "없애다, 처분하다, 떨쳐내다; (사람을) 쫓아내다",
+"example": "We need to get rid of these old files.",
+"example_ko": "이 낡은 파일들을 없애야 한다."
+},
+{
+"word": "revel in",
+"meaning": "~을 만끽하다, 한껏 즐기다, 신나게 누리다",
+"example": "He reveled in the attention.",
+"example_ko": "그는 그 관심을 한껏 즐겼다."
+},
+{
+"word": "revealing",
+"meaning": "많은 것을 드러내는, 시사하는 바가 큰; (옷이) 노출이 심한",
+"example": "The interview was revealing in its candor.",
+"example_ko": "그 인터뷰는 솔직함이라는 점에서 드러내는 바가 많았다."
+},
+{
+"word": "fortitude",
+"meaning": "꿋꿋함, 역경을 견디는 용기, 불굴의 인내",
+"example": "She bore the illness with great fortitude.",
+"example_ko": "그는 그 병을 아주 꿋꿋하게 견뎌냈다."
+},
+{
+"word": "no one in particular",
+"meaning": "딱히 누구랄 것 없이, 특정한 누구도 아닌",
+"example": "He said it to no one in particular.",
+"example_ko": "그는 딱히 누구에게랄 것 없이 그 말을 했다."
+},
+{
+"word": "connotation",
+"meaning": "함축, 내포된 뉘앙스 (단어에 따라붙는 느낌)",
+"example": "The word \"cheap\" has negative connotations.",
+"example_ko": "cheap이라는 말에는 부정적인 뉘앙스가 있다."
+},
+{
+"word": "assume",
+"meaning": "추정하다, 당연하게 여기다; (역할·책임을) 맡다; (태도를) 취하다",
+"example": "I assumed he was still asleep.",
+"example_ko": "나는 그가 아직 자고 있으려니 생각했다."
+},
+{
+"word": "hobble",
+"meaning": "절뚝거리며 걷다; (활동을) 방해하다",
+"example": "He hobbled to the door with his new cane.",
+"example_ko": "그는 새로 산 지팡이를 짚고 절뚝이며 문으로 갔다."
+},
+{
+"word": "occur",
+"meaning": "일어나다, 발생하다; (생각이) 문득 떠오르다",
+"example": "The change occurred gradually.",
+"example_ko": "그 변화는 서서히 일어났다."
+},
+{
+"word": "barely",
+"meaning": "간신히, 가까스로; 거의 ~않다",
+"example": "By this point he could barely walk.",
+"example_ko": "이 무렵 그는 거의 걷지 못했다."
+},
+{
+"word": "humid",
+"meaning": "습한, 눅눅한, 후텁지근한",
+"example": "It was a humid afternoon in late August.",
+"example_ko": "8월 말의 후텁지근한 오후였다."
+},
+{
+"word": "zap",
+"meaning": "전기 자극을 가하다, 찌릿하게 하다; 순식간에 해치우다; (리모컨으로) 채널을 돌리다",
+"example": "They zapped the tumor with radiation.",
+"example_ko": "그들은 방사선으로 종양을 태웠다."
+},
+{
+"word": "neurological",
+"meaning": "신경학적인, 신경계의",
+"example": "The symptoms pointed to a neurological disorder.",
+"example_ko": "증상들은 신경계 질환을 가리키고 있었다."
+},
+{
+"word": "intestine",
+"meaning": "장, 창자",
+"example": "The scan showed a blockage in his small intestine.",
+"example_ko": "검사에서 그의 소장에 막힌 곳이 보였다."
+},
+{
+"word": "meanwhile",
+"meaning": "그동안에, 그러는 사이; 한편",
+"example": "Meanwhile, his body kept failing him.",
+"example_ko": "그러는 사이 그의 몸은 계속 무너져 갔다."
+},
+{
+"word": "startling",
+"meaning": "깜짝 놀라게 하는, 놀라운",
+"example": "The change in him was startling.",
+"example_ko": "그의 변화는 놀라울 정도였다."
+},
+{
+"word": "inexplicably",
+"meaning": "설명할 수 없게, 영문도 모르게, 까닭 없이",
+"example": "He inexplicably began to laugh.",
+"example_ko": "그는 영문 모르게 웃기 시작했다."
+},
+{
+"word": "stumble",
+"meaning": "비틀거리다, 발을 헛디디다; (말을) 더듬다; 우연히 마주치다",
+"example": "He stumbled on the last step and caught the rail.",
+"example_ko": "그는 마지막 계단에서 발을 헛디뎌 난간을 붙잡았다."
+},
+{
+"word": "inject",
+"meaning": "주사하다, 주입하다; (활력·자금을) 불어넣다",
+"example": "The nurse injected the drug into his arm.",
+"example_ko": "간호사가 그의 팔에 약을 주사했다."
+},
+{
+"word": "labored",
+"meaning": "(호흡이) 힘겨운, 가쁜; (글·농담이) 억지스러운",
+"example": "His breathing had become labored.",
+"example_ko": "그의 호흡은 가빠져 있었다."
+},
+{
+"word": "commandeer",
+"meaning": "(강제로) 징발하다, 마음대로 차지하다",
+"example": "The army commandeered every truck in the village.",
+"example_ko": "군대는 마을의 모든 트럭을 징발했다."
+},
+{
+"word": "conductor",
+"meaning": "지휘자; (기차·버스의) 차장; (전기·열의) 전도체",
+"example": "The conductor raised his baton and the hall went silent.",
+"example_ko": "지휘자가 지휘봉을 들자 홀이 조용해졌다."
+},
+{
+"word": "prominent",
+"meaning": "눈에 띄는, 두드러진; 저명한, 중요한",
+"example": "He had a prominent nose and a crooked smile.",
+"example_ko": "그는 오뚝한 코와 한쪽으로 올라간 미소를 가졌다."
+},
+{
+"word": "tuft",
+"meaning": "(머리카락·풀 등의) 다발, 뭉치, 술",
+"example": "A tuft of white hair stood up at the back of his head.",
+"example_ko": "그의 뒤통수에는 흰 머리카락 한 뭉치가 삐죽 서 있었다."
+},
+{
+"word": "thinning",
+"meaning": "(머리숱이) 성글어지는, 점점 적어지는",
+"example": "He ran a hand through his thinning hair.",
+"example_ko": "그는 성글어진 머리카락을 손으로 쓸어 넘겼다."
+},
+{
+"word": "whisk",
+"meaning": "휙 데려가다, 재빨리 옮기다; (거품기로) 휘젓다",
+"example": "He was whisked off to the hospital.",
+"example_ko": "그는 서둘러 병원으로 실려 갔다."
+},
+{
+"word": "hesitation",
+"meaning": "망설임, 주저",
+"example": "He answered without hesitation.",
+"example_ko": "그는 망설임 없이 대답했다."
+},
+{
+"word": "shed",
+"meaning": "(눈물·피를) 흘리다; (잎·털을) 떨구다; (빛을) 내뿜다; 벗어던지다",
+"example": "He shed tears without embarrassment.",
+"example_ko": "그는 부끄러워하지 않고 눈물을 흘렸다."
+},
+{
+"word": "thesis",
+"meaning": "논문, 학위논문; (글의) 논지, 주장",
+"example": "He was still writing his thesis when he got sick.",
+"example_ko": "그는 병에 걸렸을 때도 여전히 논문을 쓰고 있었다."
+},
+{
+"word": "multitude",
+"meaning": "다수, 수많은 것들; 군중",
+"example": "A multitude of small decisions had brought him here.",
+"example_ko": "수많은 작은 결정들이 그를 여기까지 데려왔다."
+},
+{
+"word": "acknowledge",
+"meaning": "인정하다; (받았음을) 알리다; 아는 척하다",
+"example": "He acknowledged that he had been wrong.",
+"example_ko": "그는 자기가 틀렸다는 것을 인정했다."
+},
+{
+"word": "clarity",
+"meaning": "명료함, 선명함; (생각의) 또렷함",
+"example": "He spoke with surprising clarity about his own death.",
+"example_ko": "그는 자신의 죽음에 대해 놀랄 만큼 또렷하게 말했다."
+},
+{
+"word": "purchase",
+"meaning": "구입하다, 매입하다 (buy의 격식체)",
+"example": "He purchased a cane.",
+"example_ko": "그는 지팡이를 샀다."
+},
+{
+"word": "of sorts",
+"meaning": "일종의 ~, ~ 비슷한 것 (변변치 않다는 뉘앙스)",
+"example": "He gave a speech of sorts.",
+"example_ko": "그는 연설 비슷한 걸 했다."
+},
+{
+"word": "rear end",
+"meaning": "엉덩이 (완곡어); (차량의) 뒷부분",
+"example": "He slipped and landed on his rear end.",
+"example_ko": "그는 미끄러져 엉덩방아를 찧었다."
+},
+{
+"word": "put a scope up",
+"meaning": "내시경을 (몸속으로) 집어넣다",
+"example": "The doctors put a scope up his rear end to look at his intestine.",
+"example_ko": "의사들은 그의 장을 살펴보려고 항문으로 내시경을 집어넣었다."
+},
+{
+"word": "take no notice",
+"meaning": "아랑곳하지 않다, 전혀 신경 쓰지 않다",
+"example": "It took no notice at all.",
+"example_ko": "그것은 전혀 아랑곳하지 않았다."
+},
+{
+"word": "stunned",
+"meaning": "충격을 받은, 망연자실한, 얼떨떨한",
+"example": "She was stunned by the news.",
+"example_ko": "그는 그 소식에 충격을 받았다."
+},
+{
+"word": "by this point",
+"meaning": "이 무렵에는, 이 시점에 이르러서는",
+"example": "By this point he could barely walk.",
+"example_ko": "이 무렵 그는 거의 걷지 못했다."
+},
+{
+"word": "long before",
+"meaning": "훨씬 전에, 한참 전부터",
+"example": "It was coming long before that.",
+"example_ko": "그것은 그보다 훨씬 전부터 다가오고 있었다."
+},
+{
+"word": "lindy",
+"meaning": "린디합을 추다 (1930~40년대 유행한 스윙 춤)",
+"example": "He used to lindy to the big bands every Saturday night.",
+"example_ko": "그는 토요일 밤마다 빅밴드 음악에 맞춰 린디를 추곤 했다."
+},
+{
+"word": "crooked",
+"meaning": "삐뚤어진, 비뚤비뚤한, 굽은; 부정직한",
+"example": "Although his teeth are crooked and his lower ones are slanted back-as if someone had once punched them in-when he smiles it's as if you'd just told him the first joke on earth.",
+"example_ko": "비록 그의 이는 삐뚤삐뚤하고 아랫니는 마치 누군가 한 대 쳐서 밀어 넣기라도 한 것처럼 안쪽으로 기울어져 있지만, 그가 웃을 때면 마치 당신이 그에게 세상 최초의 농담을 방금 들려준 것 같은 표정이 된다."
+},
+{
+"word": "in lieu of",
+"meaning": "~ 대신에, ~를 갈음하여",
+"example": "A funeral was held in lieu of graduation.",
+"example_ko": "졸업식 대신 장례식이 열렸다."
+},
+{
+"word": "now and then",
+"meaning": "가끔, 이따금, 때때로",
+"example": "We still meet now and then.",
+"example_ko": "우리는 아직도 가끔 만난다."
+},
+{
+"word": "beg to be done",
+"meaning": "(사물이) ~해달라고 조르는 듯하다, 꼭 ~해야 할 것 같다",
+"example": "The book begs to be read aloud.",
+"example_ko": "그 책은 소리 내어 읽어달라고 조르는 것 같다."
+},
+{
+"word": "nourishing",
+"meaning": "영양이 풍부한, 몸에 좋은; (마음을) 살찌우는",
+"example": "Her prose is as sweet and nourishing as fresh summer corn.",
+"example_ko": "그의 문장은 갓 딴 여름 옥수수처럼 달콤하고 영양이 풍부하다."
+},
+{
+"word": "immunity",
+"meaning": "면역(력); 면제, 면책",
+"example": "Most people develop immunity after infection.",
+"example_ko": "대부분의 사람은 감염 후 면역이 생긴다."
+},
+{
+"word": "flinch",
+"meaning": "움찔하다, 주춤하다; (~을) 피하다, 회피하다",
+"example": "He didn't flinch when the needle went in.",
+"example_ko": "주사가 들어갈 때 그는 움찔하지도 않았다."
+},
+{
+"word": "occasion",
+"meaning": "때, 경우; 특별한 행사; (격식) 계기",
+"example": "I've met him on several occasions.",
+"example_ko": "나는 그를 여러 차례 만난 적이 있다."
+},
+{
+"word": "toughen",
+"meaning": "단련시키다, 강하게 만들다; (규정을) 강화하다",
+"example": "Years of hardship toughened him.",
+"example_ko": "오랜 고생이 그를 단단하게 만들었다."
+},
+{
+"word": "repossess",
+"meaning": "(대금 미납으로) 압류하다, 회수하다",
+"example": "The bank repossessed their car after three missed payments.",
+"example_ko": "은행은 세 번의 연체 후 그들의 차를 압류했다."
+},
+{
+"word": "no longer",
+"meaning": "더 이상 ~ 아니다, 이제는 ~하지 않다",
+"example": "He no longer works here.",
+"example_ko": "그는 더 이상 여기서 일하지 않는다."
+},
+{
+"word": "poverty",
+"meaning": "빈곤, 가난; (추상적) 결핍, 빈약함",
+"example": "Millions of people still live in poverty.",
+"example_ko": "수백만 명이 여전히 빈곤 속에 산다."
+},
+{
+"word": "exhaust",
+"meaning": "지치게 하다; 다 써버리다, 소진하다",
+"example": "The storm exhausted itself by morning.",
+"example_ko": "폭풍은 아침이 되자 제풀에 잦아들었다."
+},
+{
+"word": "erect",
+"meaning": "세우다, 건립하다; (장벽·구조물을) 설치하다",
+"example": "They erected a statue in the square.",
+"example_ko": "그들은 광장에 동상을 세웠다."
+},
+{
+"word": "ravages",
+"meaning": "참화, 파괴가 남긴 상처, 황폐해진 흔적",
+"example": "The building still bears the ravages of war.",
+"example_ko": "그 건물에는 아직도 전쟁의 상흔이 남아 있다."
+},
+{
+"word": "gird yourself for",
+"meaning": "~에 대비해 마음을 단단히 먹다, 각오를 다지다",
+"example": "Investors are girding themselves for another downturn.",
+"example_ko": "투자자들은 또 한 번의 침체에 대비하고 있다."
+},
+{
+"word": "scant",
+"meaning": "부족한, 빠듯한, 거의 없는",
+"example": "They paid scant attention to the warnings.",
+"example_ko": "그들은 경고에 거의 주의를 기울이지 않았다."
+},
+{
+"word": "shabby",
+"meaning": "낡아빠진, 허름한; 비열한, 옹졸한",
+"example": "He wore a shabby coat with frayed cuffs.",
+"example_ko": "그는 소맷단이 해진 허름한 코트를 입고 있었다."
+},
+{
+"word": "mettle",
+"meaning": "기개, 근성, 배짱 (어려움 앞에서 드러나는 뚝심)",
+"example": "The crisis tested the mettle of the new manager.",
+"example_ko": "그 위기는 신임 관리자의 근성을 시험했다."
+},
+{
+"word": "advance",
+"meaning": "전진하다, 진격하다; (계획·이익을) 진전시키다",
+"example": "The troops advanced on the capital.",
+"example_ko": "부대가 수도로 진격했다."
+},
+{
+"word": "retreat",
+"meaning": "후퇴하다, 물러나다; (입장에서) 물러서다",
+"example": "The army retreated across the river.",
+"example_ko": "군대는 강을 건너 후퇴했다."
+},
+{
+"word": "scramble to",
+"meaning": "허둥지둥 서둘러 ~하려 하다, 부랴부랴 ~에 나서다",
+"example": "Officials scrambled to contain the fallout.",
+"example_ko": "당국은 그 파장을 수습하려 허둥댔다."
+},
+{
+"word": "pale in comparison to",
+"meaning": "~에 비하면 별것 아니다, ~ 앞에서 빛이 바래다",
+"example": "Last year's protests pale in comparison to this.",
+"example_ko": "작년 시위는 이번 것에 비하면 아무것도 아니다."
+},
+{
+"word": "convert A into B",
+"meaning": "A를 B로 전환하다, 개조하다",
+"example": "They converted the old factory into apartments.",
+"example_ko": "그들은 낡은 공장을 아파트로 개조했다."
+},
+{
+"word": "paralyze",
+"meaning": "마비시키다; (기능·조직을) 정지시키다",
+"example": "The strike paralyzed the entire transit system.",
+"example_ko": "파업이 교통망 전체를 마비시켰다."
+},
+{
+"word": "assert",
+"meaning": "단언하다, 강하게 주장하다; (권리·권위를) 행사하다, 내세우다",
+"example": "He asserted that the election was fair.",
+"example_ko": "그는 선거가 공정했다고 단언했다."
+},
+{
+"word": "ratify",
+"meaning": "(조약·합의를) 비준하다, 정식 승인하다",
+"example": "The senate ratified the treaty in March.",
+"example_ko": "상원은 3월에 그 조약을 비준했다."
+},
+{
+"word": "inaugural",
+"meaning": "취임의; 첫 번째의, 개막의",
+"example": "His inaugural address lasted only twelve minutes.",
+"example_ko": "그의 취임 연설은 12분밖에 걸리지 않았다."
+},
+{
+"word": "be sworn in",
+"meaning": "취임 선서를 하고 취임하다, 선서 후 공식 취임하다",
+"example": "She was sworn in as the country's first female president.",
+"example_ko": "그는 그 나라 최초의 여성 대통령으로 취임했다."
+},
+{
+"word": "predominate",
+"meaning": "우세하다, 다수를 차지하다; 지배적이다",
+"example": "Older voters predominate in rural districts.",
+"example_ko": "시골 선거구에서는 고령 유권자가 다수를 차지한다."
+},
+{
+"word": "invincible",
+"meaning": "무적의, 정복할 수 없는; (의지가) 꺾이지 않는",
+"example": "The team looked invincible last season.",
+"example_ko": "그 팀은 지난 시즌 무적처럼 보였다."
+},
+{
+"word": "unless",
+"meaning": "~하지 않는 한, ~한 경우를 제외하고 (접속사. if ... not과 같다)",
+"example": "No one is crushed by Fortune, unless they are first deceived by her.",
+"example_ko": "먼저 그녀에게 속아 넘어가지 않는 한, 그 누구도 운명에게 짓밟히지 않는다."
+},
+{
+"word": "burst someone's bubble",
+"meaning": "환상을 깨뜨리다, 들뜬 기분에 찬물을 끼얹다 (기대·착각을 무너뜨리다)",
+"example": "Sorry to burst your bubble, but the deal fell through.",
+"example_ko": "찬물 끼얹어서 미안한데, 그 거래는 무산됐어."
+},
+{
+"word": "wrath",
+"meaning": "진노, 격노 (신·권력자의 무서운 분노). anger의 문어체·성경체 표현",
+"example": "He feared the wrath of his father.",
+"example_ko": "그는 아버지의 진노를 두려워했다."
+},
+{
+"word": "bemoan",
+"meaning": "한탄하다, 푸념하다 (불평하며 슬퍼하다)",
+"example": "He spent the evening bemoaning his bad luck.",
+"example_ko": "그는 저녁 내내 자기 불운을 한탄하며 보냈다."
+},
+{
+"word": "instinct",
+"meaning": "본능; 직감, 감 (배우지 않아도 아는 것, 또는 근거 없이 드는 판단)",
+"example": "My instinct told me not to trust him.",
+"example_ko": "직감이 그를 믿지 말라고 했다."
+},
+{
+"word": "consequence",
+"meaning": "결과, 결말 (어떤 행동에서 따라 나온, 흔히 좋지 않은); 중대성",
+"example": "He didn't think about the consequences of his actions.",
+"example_ko": "그는 자기 행동의 결과를 생각하지 않았다."
+},
+{
+"word": "scold",
+"meaning": "꾸짖다, 야단치다 (주로 윗사람이 아랫사람에게 화내며); 명사형 scolding = 꾸지람",
+"example": "She scolded the boy for lying to her.",
+"example_ko": "그는 자신에게 거짓말한 아이를 꾸짖었다."
+},
+{
+"word": "pompous",
+"meaning": "거들먹거리는, 젠체하는 (자기가 대단한 줄 알고 과장되게 구는)",
+"example": "He gave a long, pompous speech about his own achievements.",
+"example_ko": "그는 자기 업적에 대해 길고 젠체하는 연설을 했다."
+},
+{
+"word": "deceive",
+"meaning": "속이다, 기만하다 (사실이 아닌 것을 믿게 만들다)",
+"example": "We were deceived by his confident manner.",
+"example_ko": "우리는 그의 자신만만한 태도에 속았다."
+},
+{
+"word": "affair",
+"meaning": "일, 사건, 사안; (복수 affairs) 업무, 정세, 사무; 불륜, 바람",
+"example": "The whole affair was deeply embarrassing for the company.",
+"example_ko": "그 사건 전체가 회사에는 대단히 난처한 일이었다."
+},
+{
+"word": "hew to",
+"meaning": "(원칙·노선을) 고수하다, 충실히 따르다 (미국식 격식)",
+"example": "The report hews closely to the original findings.",
+"example_ko": "그 보고서는 원래의 조사 결과를 충실히 따르고 있다."
+},
+{
+"word": "toe the line",
+"meaning": "규범을 따르다, 시키는 대로 하다",
+"example": "New hires are expected to toe the line for the first year.",
+"example_ko": "신입은 첫 해에는 정해진 방침을 따를 것으로 기대된다."
+},
+{
+"word": "sin",
+"meaning": "(종교·도덕적) 죄; (구어) 아까운 일, 못할 짓",
+"example": "Pride is traditionally counted as a sin.",
+"example_ko": "교만은 전통적으로 죄로 꼽힌다."
+},
+{
+"word": "harangue",
+"meaning": "장황하게 훈계하다, 몰아붙이듯 일장 연설을 하다 — (명사) 장광설",
+"example": "He harangued the crowd for nearly an hour.",
+"example_ko": "그는 거의 한 시간 동안 군중에게 열변을 토했다."
+},
+{
+"word": "persuade",
+"meaning": "설득하다, 설득해서 ~하게 만들다",
+"example": "She persuaded him to reconsider the offer.",
+"example_ko": "그녀는 그를 설득해 제안을 재고하게 했다."
+},
+{
+"word": "offensive",
+"meaning": "모욕적인, 불쾌감을 주는; 공격적인 — (명사) 공세",
+"example": "The joke was deeply offensive to many viewers.",
+"example_ko": "그 농담은 많은 시청자에게 매우 모욕적이었다."
+},
+{
+"word": "jibe with",
+"meaning": "~와 들어맞다, 앞뒤가 맞다 (주로 미국식)",
+"example": "His account doesn't jibe with the evidence.",
+"example_ko": "그의 진술은 증거와 맞아떨어지지 않는다."
+},
+{
+"word": "true to form",
+"meaning": "늘 그렇듯, 그 사람답게, 예상대로",
+"example": "True to form, he arrived twenty minutes late.",
+"example_ko": "늘 그렇듯 그는 20분 늦게 도착했다."
+},
+{
+"word": "be diametrically opposed",
+"meaning": "정반대이다, 정면으로 대립하다",
+"example": "Their views on regulation are diametrically opposed.",
+"example_ko": "규제에 대한 두 사람의 견해는 정반대다."
+},
+{
+"word": "quote",
+"meaning": "인용하다; 견적을 내다 — (명사) 인용문, 견적서",
+"example": "He quoted Seneca to make his point.",
+"example_ko": "그는 자기 주장을 뒷받침하려고 세네카를 인용했다."
+},
+{
+"word": "breakthrough",
+"meaning": "돌파구, 획기적 발전, 큰 진전",
+"example": "The lab made a major breakthrough in battery design.",
+"example_ko": "그 연구소는 배터리 설계에서 중대한 돌파구를 마련했다."
+},
+{
+"word": "embrace",
+"meaning": "(변화·생각을) 기꺼이 받아들이다, 포용하다; 껴안다",
+"example": "The team embraced the new workflow within a week.",
+"example_ko": "팀은 일주일 만에 새 업무 방식을 기꺼이 받아들였다."
+},
+{
+"word": "conservative",
+"meaning": "보수적인; (추정이) 조심스러운, 낮춰 잡은",
+"example": "That is a conservative estimate — the real figure may be higher.",
+"example_ko": "그것은 보수적으로 잡은 추정치다. 실제 수치는 더 높을 수 있다."
+},
+{
+"word": "best practice",
+"meaning": "모범 사례, 업계에서 가장 나은 것으로 통하는 방식",
+"example": "Follow security best practices when handling tokens.",
+"example_ko": "토큰을 다룰 때는 보안 모범 사례를 따르라."
+},
+{
+"word": "monopolize",
+"meaning": "독점하다; (대화·시간을) 독차지하다",
+"example": "One firm monopolized the market for two decades.",
+"example_ko": "한 회사가 20년간 그 시장을 독점했다."
+},
+{
+"word": "expenditure",
+"meaning": "지출, 경비; (시간·에너지의) 소모",
+"example": "Public expenditure rose by four percent last year.",
+"example_ko": "공공 지출이 작년에 4퍼센트 증가했다."
+},
+{
+"word": "equation",
+"meaning": "방정식; (여러 요인이 얽힌) 상황 전체, 고려해야 할 관계",
+"example": "That new regulation changes the equation entirely.",
+"example_ko": "그 새 규제는 상황 전체를 완전히 바꿔놓는다."
+},
+{
+"word": "obscene",
+"meaning": "외설적인, 음란한; (액수가) 터무니없이 과한",
+"example": "The post was removed for obscene content.",
+"example_ko": "그 게시물은 외설적인 내용 때문에 삭제되었다."
+},
+{
+"word": "can't afford",
+"meaning": "~할 여유가 없다 (돈·시간); ~해서는 안 된다 (감당할 수 없어서)",
+"example": "We can't afford another delay.",
+"example_ko": "또 한 번의 지연은 감당할 수 없다."
+},
+{
+"word": "forge ahead",
+"meaning": "(난관에도) 힘차게 밀고 나아가다, 박차를 가하다",
+"example": "Despite the setback, they forged ahead with the launch.",
+"example_ko": "차질에도 불구하고 그들은 출시를 밀어붙였다."
+},
+{
+"word": "fatigue",
+"meaning": "피로, 피로감; (금속·재료의) 피로",
+"example": "Decision fatigue sets in by late afternoon.",
+"example_ko": "오후 늦게가 되면 판단 피로가 찾아온다."
+},
+{
+"word": "spite",
+"meaning": "악의, 앙심, 심술; (in spite of) ~에도 불구하고",
+"example": "He did it out of spite, not for any real reason.",
+"example_ko": "그는 특별한 이유도 없이 앙심에서 그렇게 했다."
+},
+{
+"word": "reluctance",
+"meaning": "꺼림, 마음이 내키지 않음",
+"example": "He agreed, but with obvious reluctance.",
+"example_ko": "그는 동의했지만 내키지 않는 기색이 역력했다."
+},
+{
+"word": "impulse",
+"meaning": "충동, 갑작스러운 욕구; (물리·전기) 자극",
+"example": "He bought it on impulse and returned it the next day.",
+"example_ko": "그는 충동적으로 그것을 샀다가 다음 날 반품했다."
+},
+{
+"word": "be torn apart by",
+"meaning": "~로 산산이 찢기다, 분열되다; (마음이) 갈가리 찢기다",
+"example": "The country was torn apart by civil war.",
+"example_ko": "그 나라는 내전으로 갈가리 찢겼다."
+},
+{
+"word": "begrudging",
+"meaning": "마지못한, 억지로 인정하는",
+"example": "He gave a begrudging nod of approval.",
+"example_ko": "그는 마지못해 고개를 끄덕여 인정했다."
+},
+{
+"word": "undertake",
+"meaning": "(일·책임을) 맡다, 착수하다; ~하기로 약속하다",
+"example": "The team undertook a full review of the codebase.",
+"example_ko": "팀은 코드베이스 전면 검토에 착수했다."
+},
+{
+"word": "promptness",
+"meaning": "신속함, 지체 없음; 시간을 잘 지킴",
+"example": "We appreciate your promptness in replying.",
+"example_ko": "신속히 답변해 주셔서 감사합니다."
+},
+{
+"word": "discipline",
+"meaning": "규율, 절제력; 학문 분야; 징계",
+"example": "It takes discipline to write every single day.",
+"example_ko": "매일 빠짐없이 쓰려면 절제력이 필요하다."
+},
+{
+"word": "serve someone well",
+"meaning": "~에게 큰 도움이 되다, 두고두고 유용하다",
+"example": "That habit will serve him well in his new role.",
+"example_ko": "그 습관은 새 역할에서 그에게 큰 도움이 될 것이다."
+},
+{
+"word": "assumption",
+"meaning": "가정, 추정; (권력·직무의) 인수",
+"example": "We are working on the assumption that funding continues.",
+"example_ko": "우리는 예산이 계속된다는 가정하에 일하고 있다."
+},
+{
+"word": "indulge in",
+"meaning": "(즐거움에) 마음껏 빠지다, 탐닉하다",
+"example": "He indulged in a long lunch and regretted it later.",
+"example_ko": "그는 긴 점심을 즐겼다가 나중에 후회했다."
+},
+{
+"word": "trench",
+"meaning": "참호; (길게 판) 도랑, 해구",
+"example": "Soldiers lived in the trenches for months at a time.",
+"example_ko": "병사들은 몇 달씩 참호에서 지냈다."
+},
+{
+"word": "indifferent to",
+"meaning": "~에 무관심한, 아랑곳하지 않는",
+"example": "Nature is indifferent to our plans.",
+"example_ko": "자연은 우리의 계획에 아랑곳하지 않는다."
+},
+{
+"word": "yet",
+"meaning": "아직 (부정·의문); 그러나, 그런데도 (접속); (최상급·비교급과 함께) 지금까지 중, 훨씬",
+"example": "It is a simple yet powerful idea.",
+"example_ko": "단순하지만 강력한 발상이다."
+},
+{
+"word": "persevere",
+"meaning": "(어려움에도) 끈기 있게 계속하다, 인내하며 밀고 나가다",
+"example": "She persevered through years of rejection.",
+"example_ko": "그녀는 수년간의 거절을 견디며 포기하지 않았다."
+},
+{
+"word": "endure",
+"meaning": "견디다, 참고 버티다; (오래) 지속되다",
+"example": "They endured months of uncertainty before the ruling came.",
+"example_ko": "그들은 판결이 나오기까지 몇 달간의 불확실성을 견뎌냈다."
+},
+{
+"word": "observation",
+"meaning": "관찰; 관찰에 따른 소견·발언; (환자·용의자의) 감시",
+"example": "The conclusion is based on careful observation, not guesswork.",
+"example_ko": "그 결론은 추측이 아니라 면밀한 관찰에 근거한다."
+},
+{
+"word": "atrophy",
+"meaning": "(근육이) 위축되다; (능력·조직이) 쇠퇴하다 — 명사로는 위축, 퇴화",
+"example": "Muscles atrophy quickly without use.",
+"example_ko": "근육은 쓰지 않으면 금세 위축된다."
+},
+{
+"word": "be subject to",
+"meaning": "~을 받게 되어 있다, ~의 대상이다; ~에 좌우되다",
+"example": "The bridge is subject to stress from heavy traffic.",
+"example_ko": "그 다리는 중차량 통행으로 인한 응력을 받는다."
+},
+{
+"word": "exert",
+"meaning": "(영향력·압력을) 행사하다, 가하다; (exert oneself) 애쓰다",
+"example": "The union exerted pressure on management to reopen talks.",
+"example_ko": "노조는 협상을 재개하도록 경영진에 압력을 가했다."
+},
+{
+"word": "under duress",
+"meaning": "강압에 못 이겨, 협박을 받아 (자유의사가 아닌 상태로)",
+"example": "The confession was made under duress.",
+"example_ko": "그 자백은 강압에 의해 이루어진 것이었다."
+},
+{
+"word": "solace",
+"meaning": "위안, 위로 (슬픔·고통 속에서 얻는)",
+"example": "He took some solace in the fact that no one was hurt.",
+"example_ko": "그는 아무도 다치지 않았다는 사실에서 그나마 위안을 얻었다."
+},
+{
+"word": "relinquish",
+"meaning": "(권리·지위·통제권을) 포기하다, 내주다",
+"example": "She relinquished control of the company to her successor.",
+"example_ko": "그녀는 회사의 경영권을 후임자에게 넘겼다."
+},
+{
+"word": "inflict on",
+"meaning": "(고통·피해·벌을) ~에게 가하다, 입히다",
+"example": "The storm inflicted serious damage on the harbor.",
+"example_ko": "폭풍은 항구에 심각한 피해를 입혔다."
+},
+{
+"word": "ache for",
+"meaning": "~를 몹시 그리워하다, 애타게 갈망하다 (동사 ache: 쑤시다, 아프다)",
+"example": "She ached for the life she had left behind.",
+"example_ko": "그녀는 두고 온 삶을 사무치게 그리워했다."
+},
+{
+"word": "submit to",
+"meaning": "~에 굴복하다, 순순히 따르다; (검사 등을) 받다",
+"example": "He refused to submit to their demands.",
+"example_ko": "그는 그들의 요구에 굴복하기를 거부했다."
+},
+{
+"word": "wrenching",
+"meaning": "마음을 쥐어짜는, 고통스러운; (동사 wrench) 비틀다, 왈칵 잡아채다",
+"example": "It was a gut-wrenching decision to close the office.",
+"example_ko": "사무실을 닫는 것은 속이 뒤집힐 만큼 괴로운 결정이었다."
+},
+{
+"word": "lip",
+"meaning": "입술; (구어) 건방진 말대꾸; (컵·그릇의) 가장자리",
+"example": "He bit his lip to keep from crying.",
+"example_ko": "그는 울음을 참으려고 입술을 깨물었다."
+},
+{
+"word": "permanent",
+"meaning": "영구적인, 영속하는; (일자리가) 정규의",
+"example": "The damage to the nerve is permanent.",
+"example_ko": "그 신경 손상은 영구적이다."
+},
+{
+"word": "obligation",
+"meaning": "의무, 책무 (외부에서 지워진 구속력)",
+"example": "We have a legal obligation to report the incident.",
+"example_ko": "우리는 그 사건을 신고할 법적 의무가 있다."
+},
+{
+"word": "spare",
+"meaning": "(수고·고통을) 면하게 해주다; (시간·돈을) 내주다; 목숨을 살려주다",
+"example": "She was spared the embarrassment of explaining herself.",
+"example_ko": "그녀는 스스로를 해명해야 하는 창피를 면했다."
+},
+{
+"word": "further",
+"meaning": "더 나아가, 더욱; (형용사) 추가의, 더 이상의; (동사) 증진시키다",
+"example": "We need further information before deciding.",
+"example_ko": "결정하기 전에 추가 정보가 필요하다."
+},
+{
+"word": "determine",
+"meaning": "(조사해서) 알아내다, 밝혀내다; 결정짓다, 좌우하다; 결심하다",
+"example": "Investigators are trying to determine the cause of the outage.",
+"example_ko": "조사관들은 정전의 원인을 밝히려 하고 있다."
+},
+{
+"word": "aspect",
+"meaning": "(사물의) 측면, 양상, 국면",
+"example": "We looked at every aspect of the proposal.",
+"example_ko": "우리는 그 제안의 모든 측면을 검토했다."
+},
+{
+"word": "dedicate",
+"meaning": "(시간·노력을) 바치다, 전념하다; 헌정하다",
+"example": "She dedicated herself to rebuilding the team.",
+"example_ko": "그녀는 팀을 재건하는 데 자신을 바쳤다."
+},
+{
+"word": "for that matter",
+"meaning": "그 문제라면, 그러고 보니 ~도 마찬가지로 (앞말을 확장할 때)",
+"example": "I have never met him, or his brother for that matter.",
+"example_ko": "나는 그를 만난 적이 없다. 그러고 보니 그의 형도 마찬가지다."
+},
+{
+"word": "notion",
+"meaning": "관념, 견해, 막연한 생각",
+"example": "He rejects the notion that talent alone is enough.",
+"example_ko": "그는 재능만으로 충분하다는 견해를 거부한다."
+},
+{
+"word": "dispute",
+"meaning": "이의를 제기하다, 반박하다; (명사) 분쟁, 논쟁",
+"example": "Few would dispute the notion that trust takes years to build.",
+"example_ko": "신뢰를 쌓는 데 수년이 걸린다는 견해에 이의를 제기할 사람은 거의 없을 것이다."
+},
+{
+"word": "decisive",
+"meaning": "결정적인; 결단력 있는",
+"example": "That meeting was the decisive moment of the negotiation.",
+"example_ko": "그 회의가 협상의 결정적 순간이었다."
+},
+{
+"word": "punctuate",
+"meaning": "(사건이) 중간중간 끼어들다, 수놓다; 구두점을 찍다",
+"example": "The silence was punctuated by distant sirens.",
+"example_ko": "정적은 멀리서 들리는 사이렌 소리에 간간이 깨졌다."
+},
+{
+"word": "this + 명사 + thing",
+"meaning": "이 ~라는 거 (거창한 개념을 툭 던지듯 부르는 구어 표현)",
+"example": "We can't do this life thing halfheartedly.",
+"example_ko": "이 인생이라는 걸 건성으로 살 수는 없다."
+},
+{
+"word": "halfheartedly",
+"meaning": "마음 없이, 성의 없이, 건성으로",
+"example": "We can't do this life thing halfheartedly.",
+"example_ko": "이 인생이라는 걸 건성으로 살 수는 없다."
+},
+{
+"word": "opponent",
+"meaning": "(경기·논쟁의) 상대, 맞수; 반대자",
+"example": "She defeated her opponent in straight sets.",
+"example_ko": "그녀는 상대를 세트 스코어 완승으로 이겼다."
+},
+{
+"word": "take a turn for the worse",
+"meaning": "상황이 (갑자기) 악화되다, 나빠지는 쪽으로 돌아서다",
+"example": "His condition took a turn for the worse overnight.",
+"example_ko": "그의 상태는 밤사이 급격히 나빠졌다."
+},
+{
+"word": "adversity",
+"meaning": "역경, 고난, 불운한 처지",
+"example": "She kept her composure in the face of adversity.",
+"example_ko": "그녀는 역경 앞에서도 평정을 잃지 않았다."
+},
+{
+"word": "empowering",
+"meaning": "스스로 할 수 있다는 힘·주체성을 주는; 권한을 부여하는",
+"example": "Learning to say no was empowering.",
+"example_ko": "거절하는 법을 배운 것은 스스로에게 힘이 되는 경험이었다."
+},
+{
+"word": "formative",
+"meaning": "인격·성격 형성에 영향을 준; 형성기의",
+"example": "She spent her formative years in Busan.",
+"example_ko": "그녀는 성장기를 부산에서 보냈다."
+},
+{
+"word": "ultimately",
+"meaning": "결국, 궁극적으로; 근본적으로 따지면",
+"example": "Ultimately, the decision is yours.",
+"example_ko": "결국 결정은 당신 몫이다."
+},
+{
+"word": "wistfully",
+"meaning": "아쉬운 듯이, 그리운 듯이 (이룰 수 없음을 알면서 조용히 그리워하며)",
+"example": "She looked wistfully at the old photographs.",
+"example_ko": "그녀는 오래된 사진들을 아쉬운 눈으로 바라보았다."
+},
+{
+"word": "shackle",
+"meaning": "족쇄를 채우다, 속박하다; (명사) 족쇄, 굴레",
+"example": "You will be shackled and miserable.",
+"example_ko": "너는 속박되고 비참해질 것이다."
+},
+{
+"word": "slavish",
+"meaning": "노예 같은, 예속적인; 맹종하는, 독창성 없는",
+"example": "What is by nature slavish cannot be made free by wishing it so.",
+"example_ko": "본래 예속된 것은 바란다고 해서 자유로워지지 않는다."
+},
+{
+"word": "deem",
+"meaning": "(~라고) 여기다, 간주하다, 판단하다 (격식)",
+"example": "If you deem what is by nature slavish to be free, you will be miserable.",
+"example_ko": "본래 예속된 것을 자유롭다고 여긴다면 너는 비참해질 것이다."
+},
+{
+"word": "harm",
+"meaning": "해, 피해, 손상 (불가산); 동사로는 해치다",
+"example": "No harm can affect you.",
+"example_ko": "어떤 해도 너에게 미칠 수 없다."
+},
+{
+"word": "affect",
+"meaning": "~에 영향을 미치다; (수동태로) 감동시키다; ~인 척하다",
+"example": "No harm can affect you.",
+"example_ko": "어떤 해도 너에게 미칠 수 없다."
+},
+{
+"word": "injure",
+"meaning": "다치게 하다, 부상을 입히다 (injured = 다친, 부상당한)",
+"example": "Three workers were injured when the scaffolding collapsed.",
+"example_ko": "비계가 무너지면서 작업자 세 명이 다쳤다."
+},
+{
+"word": "severely",
+"meaning": "심하게, 혹독하게; 엄격하게",
+"example": "Two passengers were severely injured in the crash.",
+"example_ko": "그 충돌 사고로 승객 두 명이 중상을 입었다."
+},
+{
+"word": "torture",
+"meaning": "고문; (비유) 극심한 괴로움 — 동사로는 고문하다, 몹시 괴롭히다",
+"example": "The report documented the use of torture in the prison.",
+"example_ko": "그 보고서는 해당 교도소에서 자행된 고문을 기록했다."
+},
+{
+"word": "brutal",
+"meaning": "잔인한, 야만적인; 가차 없이 솔직한; (구어) 몹시 혹독한",
+"example": "The regime was known for its brutal treatment of dissidents.",
+"example_ko": "그 정권은 반체제 인사를 잔인하게 다루는 것으로 알려져 있었다."
+},
+{
+"word": "accuse",
+"meaning": "비난하다, ~했다고 몰아세우다; 혐의를 제기하다",
+"example": "She accused him of lying about the schedule.",
+"example_ko": "그녀는 그가 일정에 대해 거짓말을 했다고 비난했다."
+},
+{
+"word": "threaten",
+"meaning": "협박하다; (위험이) 위협하다, ~할 우려가 있다",
+"example": "He threatened to resign if the plan went ahead.",
+"example_ko": "그는 그 계획이 진행되면 사임하겠다고 위협했다."
+},
+{
+"word": "who does that serve?",
+"meaning": "그게 누구에게 이득인가?, 누구를 위한 것인가? (이해관계를 되묻는 수사적 질문)",
+"example": "Before you rewrite the policy, ask yourself: who does that serve?",
+"example_ko": "정책을 다시 쓰기 전에 스스로 물어라 — 그게 누구를 위한 것인가?"
+},
+{
+"word": "tempt",
+"meaning": "유혹하다, ~하고 싶게 만들다",
+"example": "The discount tempted me into buying two.",
+"example_ko": "할인 때문에 결국 두 개를 사고 말았다."
+},
+{
+"word": "utterance",
+"meaning": "발화, 입 밖에 낸 말; 말하는 행위",
+"example": "Every utterance in the interview was recorded.",
+"example_ko": "인터뷰의 모든 발언이 녹음되었다."
+},
+{
+"word": "wander",
+"meaning": "정처 없이 돌아다니다; (생각이) 딴 데로 흐르다; (길에서) 벗어나다",
+"example": "We wandered through the old town for hours.",
+"example_ko": "우리는 몇 시간이나 구시가지를 정처 없이 돌아다녔다."
+},
+{
+"word": "controversial",
+"meaning": "논란이 많은, 논쟁을 부르는",
+"example": "The decision proved highly controversial.",
+"example_ko": "그 결정은 대단히 논란이 많은 것으로 드러났다."
+},
+{
+"word": "ought to",
+"meaning": "~해야 한다 (도덕적 당위·권고); ~일 것이다 (합리적 기대)",
+"example": "You ought to apologize before it gets worse.",
+"example_ko": "일이 더 커지기 전에 사과해야 한다."
+},
+{
+"word": "inwardly",
+"meaning": "속으로는, 내심 (겉으로 드러내지 않고); 안쪽으로",
+"example": "He smiled politely but inwardly seethed.",
+"example_ko": "그는 예의 바르게 웃었지만 속으로는 분노가 끓었다."
+},
+{
+"word": "attempt",
+"meaning": "시도하다, 해보다 (격식); (명사) 시도",
+"example": "She attempted to explain, but no one listened.",
+"example_ko": "그녀는 설명하려 했지만 아무도 듣지 않았다."
+},
+{
+"word": "saying",
+"meaning": "격언, 속담, 흔히 하는 말",
+"example": "There is an old saying that haste makes waste.",
+"example_ko": "서둘면 일을 망친다는 옛말이 있다."
+},
+{
+"word": "busy oneself with",
+"meaning": "~하며 시간을 보내다, ~에 몰두하다",
+"example": "He busied himself with small repairs around the house.",
+"example_ko": "그는 집안의 자잘한 수리를 하며 시간을 보냈다."
+},
+{
+"word": "add to one's plate",
+"meaning": "(이미 바쁜 사람에게) 할 일을 더 얹다",
+"example": "That request just adds to our plate.",
+"example_ko": "그 요청은 우리 일거리만 더 늘리는 것이다."
+},
+{
+"word": "vanity",
+"meaning": "허영심, 자만; 헛됨, 무익함; (가구) 화장대",
+"example": "His vanity made him ignore every warning.",
+"example_ko": "허영심 때문에 그는 모든 경고를 무시했다."
+},
+{
+"word": "expunge",
+"meaning": "(기록에서) 완전히 삭제하다, 말소하다; (기억에서) 지워 없애다",
+"example": "The court agreed to expunge his criminal record.",
+"example_ko": "법원은 그의 범죄 기록을 말소하는 데 동의했다."
+},
+{
+"word": "ruthlessly",
+"meaning": "무자비하게, 냉혹하게; 가차 없이 철저하게",
+"example": "The regime ruthlessly suppressed all dissent.",
+"example_ko": "그 정권은 모든 반대 의견을 무자비하게 탄압했다."
+},
+{
+"word": "amid",
+"meaning": "~ 가운데에, ~ 속에서; ~한 상황에서 (전치사)",
+"example": "The company announced layoffs amid growing concerns about demand.",
+"example_ko": "수요에 대한 우려가 커지는 가운데 그 회사는 정리해고를 발표했다."
+},
+{
+"word": "rational",
+"meaning": "이성적인, 합리적인; 이성을 지닌",
+"example": "Humans are described as rational beings.",
+"example_ko": "인간은 이성적 존재로 서술된다."
+},
+{
+"word": "be required of",
+"meaning": "~에게 요구되다 (요구가 향하는 대상을 of로 표시)",
+"example": "Kant asks what is required of a rational being.",
+"example_ko": "칸트는 이성적 존재에게 무엇이 요구되는지를 묻는다."
+},
+{
+"word": "accomplish",
+"meaning": "(목표·과업을) 이루다, 완수하다, 해내다",
+"example": "We accomplished everything we set out to do.",
+"example_ko": "우리는 하려고 마음먹은 모든 것을 해냈다."
+},
+{
+"word": "sanctuary",
+"meaning": "안식처, 피난처; (야생동물) 보호구역; 성역, 성소",
+"example": "Her small garden became a sanctuary from the noise of the city.",
+"example_ko": "그녀의 작은 정원은 도시의 소음을 피할 수 있는 안식처가 되었다."
+},
+{
+"word": "tranquility",
+"meaning": "평온, 고요함 (마음의 평온과 장소의 정적 모두)",
+"example": "She moved to the countryside in search of peace and tranquility.",
+"example_ko": "그녀는 평화와 고요를 찾아 시골로 이주했다."
+},
+{
+"word": "leisure",
+"meaning": "여가, 한가한 시간; (수식어로) 여가용의",
+"example": "He spends his leisure time restoring old bicycles.",
+"example_ko": "그는 여가 시간을 낡은 자전거를 복원하는 데 쓴다."
+},
+{
+"word": "abundance",
+"meaning": "풍부함, 많음, 넘칠 만큼의 양",
+"example": "The region has an abundance of clean water.",
+"example_ko": "그 지역에는 깨끗한 물이 풍부하다."
+},
+{
+"word": "the vast majority of",
+"meaning": "압도적 다수의, 거의 대부분의",
+"example": "The vast majority of users never change the default settings.",
+"example_ko": "사용자의 압도적 다수는 기본 설정을 절대 바꾸지 않는다."
+},
+{
+"word": "majority",
+"meaning": "대다수, 과반; (영국식) 득표차",
+"example": "The majority of respondents preferred the new layout.",
+"example_ko": "응답자의 대다수는 새 레이아웃을 선호했다."
+},
+{
+"word": "vast",
+"meaning": "방대한, 광대한, 막대한 (규모·범위가 매우 큰)",
+"example": "The company holds a vast amount of user data.",
+"example_ko": "그 회사는 방대한 양의 사용자 데이터를 보유하고 있다."
+},
+{
+"word": "have hang-ups",
+"meaning": "~에 대해 콤플렉스가 있다, 괜한 거리낌·집착이 있다",
+"example": "He has hang-ups about his accent.",
+"example_ko": "그는 자기 억양에 대해 콤플렉스가 있다."
+},
+{
+"word": "beget",
+"meaning": "(어떤 결과를) 낳다, 초래하다; (고어) 자식을 낳다",
+"example": "Violence begets violence.",
+"example_ko": "폭력은 폭력을 낳는다."
+},
+{
+"word": "anything goes",
+"meaning": "뭐든 다 허용된다, 정해진 규칙이 없다",
+"example": "In this genre, anything goes.",
+"example_ko": "이 장르에서는 뭐든 다 된다."
+},
+{
+"word": "be accustomed to",
+"meaning": "~에 익숙하다 (to 뒤에 명사 또는 동명사)",
+"example": "She is accustomed to working under pressure.",
+"example_ko": "그녀는 압박 속에서 일하는 데 익숙하다."
+},
+{
+"word": "whether",
+"meaning": "~인지 (아닌지); ~이든 아니든 (접속사)",
+"example": "I'm not sure whether he'll come.",
+"example_ko": "그가 올지 잘 모르겠다."
+},
+{
+"word": "conduct",
+"meaning": "(조사·실험 등을) 실시하다, 수행하다; 처신하다; (전기·열을) 전도하다; 지휘하다",
+"example": "We conducted a survey of 500 users.",
+"example_ko": "우리는 사용자 500명을 대상으로 설문을 실시했다."
+},
+{
+"word": "conduct",
+"meaning": "행동, 처신; (업무의) 수행 방식",
+"example": "The company has a code of conduct for all employees.",
+"example_ko": "회사는 전 직원에게 적용되는 행동 규범을 두고 있다."
+},
+{
+"word": "virtue",
+"meaning": "미덕, 선함; 장점, 이점; (by virtue of) ~ 덕분에",
+"example": "Patience is a virtue.",
+"example_ko": "인내는 미덕이다."
+},
+{
+"word": "be dismissed as",
+"meaning": "~로 치부되다, ~라며 일축되다",
+"example": "Her warning was dismissed as alarmism.",
+"example_ko": "그녀의 경고는 불안 조장이라며 일축되었다."
+},
+{
+"word": "to one's liking",
+"meaning": "~의 마음에 맞게, ~의 취향에 맞게",
+"example": "If the coffee isn't to your liking, we'll make another.",
+"example_ko": "커피가 입맛에 맞지 않으시면 다시 만들어 드리겠습니다."
+},
+{
+"word": "tweak",
+"meaning": "미세하게 조정하다, 살짝 손보다; (명사) 소소한 수정",
+"example": "We just need to tweak the wording a little.",
+"example_ko": "문구만 조금 다듬으면 된다."
+},
+{
+"word": "be concerned with",
+"meaning": "~을 다루다, ~에 관한 것이다; ~에 관심·비중을 두다",
+"example": "This chapter is concerned with the ethics of persuasion.",
+"example_ko": "이 장은 설득의 윤리를 다룬다."
+},
+{
+"word": "prove",
+"meaning": "증명하다, 입증하다; (결과적으로) ~임이 드러나다",
+"example": "The new process proved effective within a month.",
+"example_ko": "새 절차는 한 달 안에 효과적임이 드러났다."
+},
+{
+"word": "frustration",
+"meaning": "좌절감, 답답함; (복수형) 짜증나는 일들; (계획의) 무산",
+"example": "He slammed the door out of frustration.",
+"example_ko": "그는 답답한 마음에 문을 쾅 닫았다."
+},
+{
+"word": "exaggerated",
+"meaning": "과장된, 부풀려진; (동작·표현이) 지나치게 큰",
+"example": "Reports of the damage were greatly exaggerated.",
+"example_ko": "피해에 대한 보도는 크게 과장되어 있었다."
+},
+{
+"word": "pursuit",
+"meaning": "(목표·꿈의) 추구; 추격; (복수형 pursuits) 활동·취미",
+"example": "She left her job in pursuit of a career in design.",
+"example_ko": "그녀는 디자인 분야의 커리어를 좇아 직장을 그만두었다."
+},
+{
+"word": "out of + 추상명사",
+"meaning": "~에서 비롯되어, ~ 때문에 (행동의 동기를 나타냄)",
+"example": "Yes, Stoics were 'superficial,' he said, 'out of profundity.'",
+"example_ko": "그렇다, 스토아 철학자들은 '피상적'이었다 — 그가 말했듯, '심오했기에' 그러했다."
+},
+{
+"word": "superficial",
+"meaning": "피상적인, 겉핥기의; 표면의, 겉에 난 (상처 등)",
+"example": "Yes, Stoics were 'superficial,' he said, 'out of profundity.'",
+"example_ko": "그렇다, 스토아 철학자들은 '피상적'이었다 — 그가 말했듯, '심오했기에' 그러했다."
+},
+{
+"word": "stay within",
+"meaning": "~ 안에 머물다, ~를 벗어나지 않다 (한계·범위를 지키다)",
+"example": "So always stay within your first impressions, and don't add to them in your head—this way nothing can happen to you.",
+"example_ko": "그러니 언제나 첫인상 안에 머물러라. 머릿속에서 거기에 무언가를 덧붙이지 마라 — 그러면 어떤 일도 너를 해칠 수 없다."
+},
+{
+"word": "this way",
+"meaning": "이렇게 하면, 이런 식으로 (in this way에서 in이 빠진 부사구). 앞에서 말한 방법을 받아 그 결과를 잇는다",
+"example": "So always stay within your first impressions, and don't add to them in your head—this way nothing can happen to you.",
+"example_ko": "그러니 언제나 첫인상 안에 머물러라. 머릿속에서 거기에 무언가를 덧붙이지 마라 — 그러면 어떤 일도 너를 해칠 수 없다."
+},
+{
+"word": "get carried away",
+"meaning": "(감정·분위기에) 휩쓸리다, 흥분해서 도가 지나치다",
+"example": "Don't get carried away by the first impression.",
+"example_ko": "첫인상에 휩쓸리지 마라."
+},
+{
+"word": "counterproductive",
+"meaning": "역효과를 낳는, 의도와 반대되는 결과를 부르는",
+"example": "Working longer hours can be counterproductive.",
+"example_ko": "근무 시간을 늘리는 것이 오히려 역효과를 낳을 수 있다."
+},
+{
+"word": "at face value",
+"meaning": "액면 그대로, 곧이곧대로 (숨은 뜻을 찾지 않고 보이는 대로)",
+"example": "Take the impression at face value and add nothing to it.",
+"example_ko": "인상을 액면 그대로 받아들이고 거기에 아무것도 덧붙이지 마라."
+},
+{
+"word": "anything more than",
+"meaning": "~ 이상의 것은 (아무것도); ~에 지나지 않는 (nothing more than)",
+"example": "Don't tell yourself anything more than what the initial impressions report.",
+"example_ko": "처음 받은 인상이 전하는 것, 그 이상을 스스로에게 말하지 마라."
+},
+{
+"word": "profundity",
+"meaning": "심오함, (생각·통찰의) 깊이 / [복수] 심오한 말들 (비꼬는 맥락에서도)",
+"example": "The profundity of his insight surprised everyone.",
+"example_ko": "그의 통찰이 지닌 깊이에 모두가 놀랐다."
+},
+{
+"word": "impression",
+"meaning": "인상, 느낌; 감명 / do an impression: 흉내, 성대모사 / [철학] 표상 — 판단 이전의 날것 그대로의 인상",
+"example": "You never get a second chance to make a first impression.",
+"example_ko": "첫인상을 남길 기회는 두 번 오지 않는다."
+},
+{
+"word": "courageously",
+"meaning": "용감하게, 담대하게 (두려움을 알면서도 옳은 바를 행하며)",
+"example": "She spoke out courageously against the decision.",
+"example_ko": "그녀는 그 결정에 용감하게 반대 목소리를 냈다."
+},
+{
+"word": "request",
+"meaning": "요청하다, 청하다 (격식) / [명사] 요청, 요구",
+"example": "We requested a copy of the contract.",
+"example_ko": "우리는 계약서 사본을 요청했다."
+},
+{
+"word": "profession",
+"meaning": "(전문 훈련·자격이 필요한) 직업; 그 직업에 종사하는 사람들 전체, 업계",
+"example": "He was what we admire in a profession we believe to be filled with the opposite of that type of person.",
+"example_ko": "그는 그런 사람과는 정반대되는 부류만 가득하다고 우리가 믿는 그 직업에서, 우리가 존경해 마지않는 바로 그 모습이었다."
+},
+{
+"word": "what (관계대명사)",
+"meaning": "~하는 것 (선행사를 포함한 관계대명사 = the thing that). 앞에 꾸밀 명사가 없다",
+"example": "He was what we admire in a profession we believe to be filled exclusively with the opposite of that type of person.",
+"example_ko": "그는 우리가 어떤 직업에서 존경해 마지않는 바로 그런 모습이었다. 하필 그런 사람과는 정반대되는 부류만 가득하다고 우리가 믿는 그 직업에서 말이다."
+},
+{
+"word": "believe A to be B",
+"meaning": "A가 B라고 믿다·여기다 (5형식). think·consider·know도 같은 방식",
+"example": "He was what we admire in a profession we believe to be filled exclusively with the opposite of that type of person.",
+"example_ko": "그는 우리가 어떤 직업에서 존경해 마지않는 바로 그런 모습이었다. 하필 그런 사람과는 정반대되는 부류만 가득하다고 우리가 믿는 그 직업에서 말이다."
+},
+{
+"word": "exclusively",
+"meaning": "오로지 ~만, 독점적으로, 다른 것은 배제하고",
+"example": "He was what we admire in a profession we believe to be filled exclusively with the opposite of that type of person.",
+"example_ko": "그는 우리가 어떤 직업에서 존경해 마지않는 바로 그런 모습이었다. 하필 그런 사람과는 정반대되는 부류만 가득하다고 우리가 믿는 그 직업에서 말이다."
+},
+{
+"word": "while + V-ing",
+"meaning": "~하면서 (동시성); ~이면서도·~인데도 (양보)",
+"example": "Lincoln was also the things he was — compassionate, deliberate, fair, open-minded, and purposeful — while being a politician.",
+"example_ko": "링컨은 정치인으로 살면서도, 동시에 그런 사람이기도 했다 — 인정 많고, 신중하고, 공정하고, 열린 마음을 지녔으며, 목적의식이 뚜렷한 사람."
+},
+{
+"word": "purposeful",
+"meaning": "목적의식이 뚜렷한, 단호한; (행동이) 뜻이 분명한",
+"example": "Lincoln was also the things he was — compassionate, deliberate, fair, open-minded, and purposeful — while being a politician.",
+"example_ko": "링컨은 정치인으로 살면서도, 동시에 그런 사람이기도 했다 — 인정 많고, 신중하고, 공정하고, 열린 마음을 지녔으며, 목적의식이 뚜렷한 사람."
+},
+{
+"word": "open-minded",
+"meaning": "열린 마음의, 편견 없는, 남의 의견을 받아들일 줄 아는",
+"example": "Lincoln was also the things he was — compassionate, deliberate, fair, open-minded, and purposeful — while being a politician.",
+"example_ko": "링컨은 정치인으로 살면서도, 동시에 그런 사람이기도 했다 — 인정 많고, 신중하고, 공정하고, 열린 마음을 지녔으며, 목적의식이 뚜렷한 사람."
+},
+{
+"word": "deliberate",
+"meaning": "신중한, 서두르지 않는; 고의적인, 의도적인",
+"example": "Lincoln was also the things he was — compassionate, deliberate, fair, open-minded, and purposeful — while being a politician.",
+"example_ko": "링컨은 정치인으로 살면서도, 동시에 그런 사람이기도 했다 — 인정 많고, 신중하고, 공정하고, 열린 마음을 지녔으며, 목적의식이 뚜렷한 사람."
+},
+{
+"word": "compassionate",
+"meaning": "인정 많은, 연민 어린, 남의 고통을 헤아리는",
+"example": "Lincoln was also the things he was — compassionate, deliberate, fair, open-minded, and purposeful — while being a politician.",
+"example_ko": "링컨은 정치인으로 살면서도, 동시에 그런 사람이기도 했다 — 인정 많고, 신중하고, 공정하고, 열린 마음을 지녔으며, 목적의식이 뚜렷한 사람."
+},
+{
+"word": "snake pit",
+"meaning": "아수라장, 서로 헐뜯고 다투는 살벌한 곳",
+"example": "The board meeting turned into a snake pit.",
+"example_ko": "이사회는 이전투구의 장으로 변했다."
+},
+{
+"word": "at odds with",
+"meaning": "~와 상충하다, 어긋나다; ~와 사이가 틀어져 있다",
+"example": "His actions are at odds with his words.",
+"example_ko": "그의 행동은 말과 어긋난다."
+},
+{
+"word": "gloss over",
+"meaning": "얼버무리고 넘어가다, (불리한 점을) 대충 다루다",
+"example": "The report glosses over the security failures.",
+"example_ko": "그 보고서는 보안 실패를 대충 얼버무리고 넘어간다."
+},
+{
+"word": "deification",
+"meaning": "신격화 (사람을 신처럼 떠받드는 일)",
+"example": "The deification of emperors was routine in Rome.",
+"example_ko": "황제를 신격화하는 일은 로마에서 흔한 관행이었다."
+},
+{
+"word": "opposite",
+"meaning": "정반대의; 맞은편의 / [명사] 정반대되는 것 / [전치사] ~의 맞은편에",
+"example": "She did the opposite of what I asked.",
+"example_ko": "그녀는 내가 부탁한 것과 정반대로 했다."
+},
+{
+"word": "admire",
+"meaning": "존경하다, 높이 사다; 감탄하며 바라보다",
+"example": "I admire her for staying calm under pressure.",
+"example_ko": "나는 그녀가 압박 속에서도 침착함을 잃지 않는 점을 존경한다."
+},
+{
+"word": "pretend",
+"meaning": "~인 척하다, 가장하다",
+"example": "He pretended not to notice.",
+"example_ko": "그는 못 본 척했다."
+},
+{
+"word": "demands of",
+"meaning": "~가 요구하는 것들, ~에 따르는 부담·의무",
+"example": "Life is also in the demands of court; there too one can live well.",
+"example_ko": "삶은 궁정의 온갖 요구 속에도 있으니, 거기서도 잘 살 수 있다."
+},
+{
+"word": "make a point",
+"meaning": "(일리 있는) 주장·지적을 하다 / make a point of ~ing: 반드시 ~하다, 의식적으로 챙겨서 ~하다",
+"example": "He made a good point about the timeline.",
+"example_ko": "그는 일정에 관해 일리 있는 지적을 했다."
+},
+{
+"word": "live well",
+"meaning": "훌륭하게 살다, 덕에 맞게 살다; (일상적으로) 넉넉하게 살다",
+"example": "Wherever a person can live, there one can also live well.",
+"example_ko": "사람이 살 수 있는 곳이라면 어디서든, 바로 그곳에서 잘 살 수도 있다."
+},
+{
+"word": "court",
+"meaning": "궁정, 왕실; 법정, 재판; (경기용) 코트 / [동사] 구애하다; (지지를) 얻으려 애쓰다",
+"example": "Life is also in the demands of court; there too one can live well.",
+"example_ko": "삶은 궁정의 온갖 요구 속에도 있으니, 거기서도 잘 살 수 있다."
+},
+{
+"word": "scrap of",
+"meaning": "아주 조금의, 한 조각의 (부정문에서 '눈곱만큼도 없다')",
+"example": "There isn't a scrap of evidence against him.",
+"example_ko": "그에게 불리한 증거라곤 눈곱만큼도 없다."
+},
+{
+"word": "all-nighter",
+"meaning": "밤샘 (공부·작업으로 밤을 꼬박 새우는 일)",
+"example": "I pulled an all-nighter to finish the report.",
+"example_ko": "보고서를 끝내려고 밤을 꼬박 새웠다."
+},
+{
+"word": "get you anywhere",
+"meaning": "(주로 부정문에서) 아무 소용이 없다, 아무 성과도 얻지 못하다",
+"example": "Complaining won't get you anywhere.",
+"example_ko": "불평해봐야 아무 소용 없다."
+},
+{
+"word": "defeatism",
+"meaning": "패배주의 (해보기도 전에 질 거라고 단정하는 태도)",
+"example": "There's no room for defeatism here.",
+"example_ko": "여기에 패배주의가 들어설 자리는 없다."
+},
+{
+"word": "hunch",
+"meaning": "예감, 직감 (근거는 없지만 드는 느낌) / [동사] 등을 구부리다",
+"example": "I had a hunch he would quit.",
+"example_ko": "그가 그만둘 것 같은 예감이 들었다."
+},
+{
+"word": "decent",
+"meaning": "괜찮은, 제법 쓸 만한; 품위 있는, 예의 바른; (사람이) 도리를 아는",
+"example": "It's a decent salary for a first job.",
+"example_ko": "첫 직장치고는 괜찮은 급여다."
+},
+{
+"word": "eke out",
+"meaning": "(부족한 것을) 아껴서 오래 쓰다; 근근이 꾸려 가다; 간신히 얻어내다",
+"example": "They eked out a living from a small farm.",
+"example_ko": "그들은 작은 농장으로 근근이 생계를 이어갔다."
+},
+{
+"word": "apply oneself",
+"meaning": "(일·공부에) 전념하다, 온 힘을 쏟아 매달리다",
+"example": "If you applied yourself, you'd finish this in an hour.",
+"example_ko": "네가 마음먹고 매달리면 한 시간이면 끝낼 텐데."
+},
+{
+"word": "maneuver",
+"meaning": "책략, 술책; (교묘한) 움직임·조치 / [동사] 요리조리 움직이다, 술수를 부리다",
+"example": "It was a clever political maneuver.",
+"example_ko": "그것은 영리한 정치적 술책이었다."
+},
+{
+"word": "the + 비교급 ~, the + 비교급 ~",
+"meaning": "~할수록 더 ~하다 (두 변화가 비례함을 나타내는 구문)",
+"example": "The more you say, the more likely you are to say something foolish.",
+"example_ko": "말을 많이 할수록, 어리석은 말을 할 가능성도 커진다."
+},
+{
+"word": "the + 형용사",
+"meaning": "~한 사람들 (형용사를 복수 보통명사로 만드는 구문). 항상 복수 동사를 받음",
+"example": "The inexperienced and fearful talk to reassure themselves.",
+"example_ko": "경험이 없고 겁 많은 사람은 스스로를 안심시키려고 말을 한다."
+},
+{
+"word": "cause oneself suffering",
+"meaning": "스스로 고통을 자초하다, 자기 자신에게 고통을 초래하다",
+"example": "The more you say, the more likely you are to ignore feedback and cause yourself suffering.",
+"example_ko": "말이 많아질수록 조언을 흘려듣고 스스로 고통을 자초하기 쉬워진다."
+},
+{
+"word": "validity",
+"meaning": "타당성 (논리·주장이 근거 있음); 유효성, (법적) 효력",
+"example": "No one questioned the validity of her argument.",
+"example_ko": "누구도 그녀 주장의 타당성에 의문을 제기하지 않았다."
+},
+{
+"word": "reassure",
+"meaning": "안심시키다, (걱정·의심을 덜어주며) 다독이다",
+"example": "The doctor reassured her that the surgery was routine.",
+"example_ko": "의사는 그 수술이 통상적인 것이라며 그녀를 안심시켰다."
+},
+{
+"word": "self-sufficiency",
+"meaning": "자급자족; 자립 (남에게 기대지 않고 스스로 해결하는 능력)",
+"example": "The village achieved food self-sufficiency within five years.",
+"example_ko": "그 마을은 5년 만에 식량 자급자족을 이루었다."
+},
+{
+"word": "subsist without",
+"meaning": "~ 없이 근근이 살아가다, ~ 없이 연명하다; ~ 없이는 존립하지 못하다",
+"example": "Some desert plants can subsist without water for months.",
+"example_ko": "어떤 사막 식물은 몇 달 동안 물 없이도 연명할 수 있다."
+},
+{
+"word": "deliberately",
+"meaning": "고의로, 일부러; 서두르지 않고 신중하게",
+"example": "She deliberately left his name off the list.",
+"example_ko": "그녀는 일부러 명단에서 그의 이름을 뺐다."
+},
+{
+"word": "blow past",
+"meaning": "휙 지나쳐 가다; (기준·예상을) 훌쩍 뛰어넘다; (마감·한도를) 넘겨 버리다; (기회를) 알아채지 못하고 놓치다",
+"example": "A cyclist blew past me on the hill.",
+"example_ko": "언덕에서 자전거 한 대가 나를 휙 지나쳐 갔다."
+},
+{
+"word": "distract",
+"meaning": "주의를 빼앗다, 집중을 방해하다; (주의를) 딴 데로 돌리다",
+"example": "Notifications distract me from deep work.",
+"example_ko": "알림이 몰입해서 하는 일에서 내 주의를 빼앗는다."
+},
+{
+"word": "claim as well",
+"meaning": "~까지도 주장하다 (덧붙여 함께 주장하다)",
+"example": "He claimed the patent, and the profits as well.",
+"example_ko": "그는 특허권을, 그리고 수익까지도 주장했다."
+},
+{
+"word": "dignity",
+"meaning": "위엄, 존엄(성); 품위",
+"example": "He accepted the decision with quiet dignity.",
+"example_ko": "그는 조용한 위엄을 지키며 그 결정을 받아들였다."
+},
+{
+"word": "in spite of that",
+"meaning": "그럼에도 불구하고",
+"example": "The budget was cut in half. In spite of that, the team shipped on time.",
+"example_ko": "예산이 절반으로 삭감되었다. 그럼에도 불구하고 팀은 제때 출시했다."
+},
+{
+"word": "avoidance",
+"meaning": "기피, 회피",
+"example": "Tax avoidance is legal; tax evasion is not.",
+"example_ko": "조세 회피는 합법이지만 탈세는 불법이다."
+},
+{
+"word": "retain",
+"meaning": "유지하다, 계속 보유하다; (기억·성질을) 간직하다",
+"example": "The company is struggling to retain young engineers.",
+"example_ko": "그 회사는 젊은 엔지니어를 붙잡아 두는 데 어려움을 겪고 있다."
+},
+{
+"word": "stay in shape",
+"meaning": "건강(몸 상태)을 유지하다, 몸매를 유지하다",
+"example": "I run three times a week to stay in shape.",
+"example_ko": "몸 상태를 유지하려고 일주일에 세 번 달린다."
+},
+{
+"word": "assert one's will",
+"meaning": "자신의 의지를 관철시키다, 뜻을 밀어붙이다",
+"example": "He asserted his will over the committee and pushed the plan through.",
+"example_ko": "그는 위원회에 자신의 의지를 관철시켜 그 계획을 통과시켰다."
+},
+{
+"word": "lie within",
+"meaning": "~의 범위 안에 있다; (권한·책임이) ~에게 있다",
+"example": "The decision lies within the manager's authority.",
+"example_ko": "그 결정은 매니저의 권한 범위 안에 있다."
+},
+{
+"word": "plague",
+"meaning": "(계속) 괴롭히다, 시달리게 하다; 성가시게 하다 (※ 명사로는 역병·전염병)",
+"example": "Technical problems plagued the launch.",
+"example_ko": "기술적 문제가 출시 내내 발목을 잡았다."
+},
+{
+"word": "writer's block",
+"meaning": "글이 안 써지는 상태, 창작 정체·슬럼프",
+"example": "I've had writer's block for three weeks.",
+"example_ko": "3주째 글이 한 줄도 안 써진다."
+},
+{
+"word": "insecurity",
+"meaning": "불안감, 자신 없음, 자격지심; (고용·식량 등의) 불안정",
+"example": "He hides his insecurity behind jokes.",
+"example_ko": "그는 자신 없음을 농담 뒤에 감춘다."
+},
+{
+"word": "adaptable",
+"meaning": "적응력 있는; (상황에 맞게) 바꿔 쓸 수 있는, 융통성 있는",
+"example": "Employers look for people who are adaptable.",
+"example_ko": "고용주들은 적응력 있는 사람을 찾는다."
+},
+{
+"word": "pragmatic",
+"meaning": "실용적인, 실질적인; (이상보다 실효를 택하는) 현실적인",
+"example": "We need a pragmatic approach, not a perfect one.",
+"example_ko": "완벽한 방안이 아니라 실용적인 방안이 필요하다."
+},
+{
+"word": "ailment",
+"meaning": "질환, (특히 가볍거나 만성적인) 병; (조직·사회의) 고질적 문제",
+"example": "She treats her minor ailments with over-the-counter medicine.",
+"example_ko": "그녀는 가벼운 잔병은 일반 의약품으로 해결한다."
+},
+{
+"word": "alone",
+"meaning": "(명사·대명사 뒤에서) 오직 ~만이; (동사 뒤에서) 혼자서, 단독으로",
+"example": "He alone can do good.",
+"example_ko": "오직 그만이 선을 행할 수 있다."
+},
+{
+"word": "he who ~",
+"meaning": "~하는 사람 (격언·문어체의 주어 구문)",
+"example": "He alone can do good who knows what things are like and what their situation is.",
+"example_ko": "사물이 어떠하며 그것들이 어떤 상황에 처해 있는지를 아는 사람만이 선을 행할 수 있다."
+},
+{
+"word": "annoyance",
+"meaning": "짜증, 불쾌감 (느끼는 감정); 짜증거리",
+"example": "He tried to hide his annoyance.",
+"example_ko": "그는 짜증을 숨기려 했다."
+},
+{
+"word": "instinctively",
+"meaning": "본능적으로, 직감적으로 (생각에 앞서 반사적으로)",
+"example": "She instinctively stepped back from the edge.",
+"example_ko": "그는 본능적으로 가장자리에서 물러섰다."
+},
+{
+"word": "bearing",
+"meaning": "관련성, 영향; 태도·풍채; 방위·방향감각; (기계) 베어링",
+"example": "This has no bearing on the decision.",
+"example_ko": "이건 그 결정과 아무 관련이 없다."
+},
+{
+"word": "nuisance",
+"meaning": "성가신 것, 골칫거리, 민폐 (짜증을 유발하는 대상); (법) 생활방해",
+"example": "Having to change trains twice is a real nuisance.",
+"example_ko": "두 번이나 갈아타야 하는 건 정말 성가시다."
+},
+{
+"word": "be derelict in one's duties",
+"meaning": "직무를 유기하다, 근무를 태만히 하다",
+"example": "An employer must have the authority to dismiss an employee who is derelict in their duties.",
+"example_ko": "고용주는 직무를 유기한 직원을 해고할 권한을 가져야 한다."
+},
+{
+"word": "slack off",
+"meaning": "농땡이 피우다, 게으름 피우다; (강도가) 약해지다",
+"example": "The boss can kick out someone who slacks off.",
+"example_ko": "대표는 농땡이 피우는 사람을 쫓아낼 수 있다."
+},
+{
+"word": "let someone go",
+"meaning": "~를 해고하다 (완곡 표현); 놓아주다",
+"example": "We had to let her go after the third missed deadline.",
+"example_ko": "마감을 세 번째로 놓친 뒤 우리는 그를 해고할 수밖에 없었다."
+},
+{
+"word": "must be able to",
+"meaning": "~할 수 있어야만 한다 (능력·권한이 갖춰져 있어야 한다)",
+"example": "The CEO must be able to fire an employee who isn't doing their job.",
+"example_ko": "대표는 근무태만인 직원을 쫓아낼 수 있어야만 한다."
+},
+{
+"word": "work within",
+"meaning": "(주어진 한계·조건) 안에서 최선을 다하다",
+"example": "We can respond by working within whatever room is left.",
+"example_ko": "우리는 남아 있는 여지가 무엇이든 그 안에서 최선을 다함으로써 대응할 수 있다."
+},
+{
+"word": "squeeze in",
+"meaning": "(바쁜 와중에) 시간·일정을 짜내어 끼워 넣다",
+"example": "He managed to squeeze in some time with his student.",
+"example_ko": "그는 어떻게든 시간을 내어 제자와 함께했다."
+},
+{
+"word": "impinge on",
+"meaning": "~에 지장을 주다; ~에 (부정적) 영향을 미치다",
+"example": "Being exiled didn't impinge on his study of philosophy.",
+"example_ko": "유배당한 것이 그의 철학 연구에 지장을 주지는 않았다."
+},
+{
+"word": "be confined to",
+"meaning": "(장소·상태 등에) 갇히다; ~에 국한되다",
+"example": "He might be confined to a wheelchair for the rest of his life.",
+"example_ko": "그는 남은 평생 휠체어 신세를 져야 할지도 모른다."
+},
+{
+"word": "cut off from",
+"meaning": "~로부터 단절되다; 차단되다",
+"example": "No one has ever been cut off from learning by exile.",
+"example_ko": "유배로 인해 배움에서 단절된 사람은 아무도 없었다."
+}
+]

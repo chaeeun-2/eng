@@ -26,6 +26,7 @@ ENG/
 ├── web/               단어장 화면 원본 (page.html · style.css · app.js) — 화면은 여기를 고친다
 └── views/             읽기용 (자동 생성, 직접 수정 금지)
     ├── wordlist.html  퀴즈 단어장 — 카드(빈칸 · 뜻 고르기)와 리스트
+    ├── widget.json    홈 화면 위젯이 읽는 단어 파일 (단어 · 뜻 · 예문 하나)
     ├── wordlist.md    전체 단어장 (abc순 고정)
     ├── by-tag.md      주제별 색인
     ├── manifest.webmanifest · sw.js · icons/   PWA 껍데기
